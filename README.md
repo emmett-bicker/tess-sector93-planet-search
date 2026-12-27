@@ -2,9 +2,10 @@
 
 AI agents searched the light of 2.2 million stars, measured by NASA's TESS telescope, for planets passing in front of them.
 
-**No planet is confirmed.** The search gave 429 signals. 38 of them passed the vetting and were on none of the public
-lists compared on 26 December 2026. 14 of those also hold up in a second measurement, and 5 of the 14 have no known
-doubt. 122 signals are false alarms, 41 are in other people's lists too, 149 were never vetted.
+**No planet is confirmed.** The search gave 429 signals. 37 of them passed the vetting and were on none of the public
+lists compared on 26 December 2026. 13 of those also hold up in a second measurement. Every one of them still has an open
+doubt, mostly that a close neighbour or a pair of stars causes the dip. 83 signals are false alarms, 50 are in other
+people's lists too, 149 were never vetted.
 
 **Start here: [CONTEXT.md](CONTEXT.md).** It has the full story, all signals, the method, the dead ends and the next steps.
 The table for programs is [findings/candidates.csv](findings/candidates.csv).

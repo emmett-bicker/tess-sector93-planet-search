@@ -1,2 +1,12 @@
 tic_id,period_days,list,status,link
 325018789,5.05506,skydex.org,published 17 December 2026 by dhillonv10; first listed by Tim Lantin,https://skydex.org/tic-325018789-01
+140511927,12.35912,Benoit on Zenodo,published 23 December 2026 as a candidate,https://doi.org/10.5281/zenodo.25550018
+1688320944,12.33111,Rahle's dossiers,published October 2026 as an unclassified signal,https://github.com/brahle/exoplanet-candidates/tree/HEAD/candidates/tic-1688320944-s01
+89247735,18.3231,Molina's search,published October 2026 as a candidate,https://github.com/fergmolina/tess-transit-candidates
+31943185,1.200763,Nguyen 2026 graded detections,"on Zenodo since 2 December 2026, graded B",https://doi.org/10.5281/zenodo.24761665
+349569924,13.345305,Nguyen 2026 graded detections,"on Zenodo since 2 December 2026, graded B",https://doi.org/10.5281/zenodo.24761665
+350144472,8.319134,Nguyen 2026 graded detections,"on Zenodo since 2 December 2026, not graded",https://doi.org/10.5281/zenodo.24761665
+349479247,8.509051,Nguyen 2026 graded detections,"on Zenodo since 2 December 2026, not graded",https://doi.org/10.5281/zenodo.24761665
+350861890,16.569903,Gilmore 2026,"published 9 November 2026 as a candidate, false-positive estimate 3.8%",https://doi.org/10.5281/zenodo.24076497
+167169658,8.614907,Aggarwal 2026,published 22 November 2026 as a planet candidate,https://doi.org/10.5281/zenodo.24440416
+288228837,2.658355,Patil 2026,"published 9 December 2026, dropped there: false-positive estimate 45%",https://doi.org/10.5281/zenodo.25014343

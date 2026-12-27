@@ -13,7 +13,7 @@
   "eumemic raw detections": 264468,
   "Claybrook 2026": 450,
   "Claybrook 2026, removed": 95,
-  "other": 1
+  "other": 11
  },
  "n": 94,
  "results": [
@@ -25,12 +25,32 @@
   {
    "tic_id": 167169658,
    "period_days": 8.614865,
-   "hits": []
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Aggarwal 2026",
+     "name": "https://doi.org/10.5281/zenodo.24440416",
+     "disposition": "published 22 November 2026 as a planet candidate",
+     "period": 8.614907,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 288228837,
    "period_days": 2.65838,
-   "hits": []
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Patil 2026",
+     "name": "https://doi.org/10.5281/zenodo.25014343",
+     "disposition": "published 9 December 2026, dropped there: false-positive estimate 45%",
+     "period": 2.658355,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 303470259,
@@ -612,7 +632,17 @@
   {
    "tic_id": 89247735,
    "period_days": 18.323747,
-   "hits": []
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Molina's search",
+     "name": "https://github.com/fergmolina/tess-transit-candidates",
+     "disposition": "published October 2026 as a candidate",
+     "period": 18.3231,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 141980042,

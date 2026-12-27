@@ -1,0 +1,53 @@
+tic_id,period_days,doubt
+271725587,20.7609,a grazing pair of stars or an unresolved blend is still possible
+269849102,3.3603,"the companion may be a small star or a brown dwarf; the dip is grazing, so its size is poorly known"
+426792772,13.0529,"a blend is not excluded: a brighter star lies 14.9 arcsec away, less than one TESS pixel"
+141822624,7.4789,"a blend is not fully ruled out; a star 4.8 arcsec away is about five magnitudes fainter"
+31943185,1.2008,"nearby stars and leftover noise are possible explanations; much weaker in Sector 93 alone"
+343723608,4.9461,the companion may be a brown dwarf or a small star
+276737768,19.3607,"a brown dwarf, a small star or an unresolved blend is still possible; strongly grazing"
+382480103,11.1750,"crowded field: only 37 to 43% of the light is this star's; the dip lasts longer than a circular orbit allows"
+393198038,4.0091,variable star with strong noise; an unresolved eclipsing pair of stars is still possible
+402751494,10.3595,"odd and even dips differ by 4 sigma in the small aperture, not in the others; blend checks needed"
+158099580,21.6012,"a faint star 1.9 arcsec away cannot be told apart; a background pair of stars is possible; only four dips"
+287495462,25.8713,"position uncertain: the light loss peaks about 3 arcsec from the star, and the result shifts with the method"
+361973079,12.9395,crowded field; several neighbours could produce the dip
+446877790,2.4438,"the agent calls it high-risk: a brown dwarf, a close pair of stars or a grazing eclipse is still possible"
+287425682,37.5074,unresolved eclipsing pairs of stars or brown dwarfs are still possible; the true period may be twice as long
+389011781,10.3871,"the dip gets shallower in later sectors; a star 3.5 arcsec away is 5.6 magnitudes fainter"
+238078013,13.3123,the light loss peaks about 5 arcsec from the star; blends need checking
+141822624,50.5842,the light loss peaks about 4 arcsec from the star; the depth depends on the aperture; a blend is possible
+287425682,139.9479,unresolved eclipsing pairs of stars or brown dwarfs are still possible; only three clean dips
+292298253,41.3258,a star 10.1 arcsec away could cause the dip; no dip was observed in Sector 93
+382246532,4.7576,"tentative: a faint star 7.9 arcsec away could cause the dip, and Sector 93 gives no support"
+350861890,9.0952,depth and position depend on the method; unresolved blends are possible
+118147695,44.1427,"a diluted eclipse of another star is possible; faint sources lie 1.6 and 2.3 arcsec away"
+238873381,0.9903,active star; the depth may depend on the aperture; weak in Sector 93 alone
+348992015,20.9412,a star 7.3 arcsec away could mimic the dip
+365080867,5.5589,crowded field; the depth depends on the aperture; stellar activity needs testing
+238894198,8.7143,timing and depth vary slightly with the aperture and the background removal
+369963576,3.6920,stellar activity and blends are not ruled out
+220423277,36.1933,"the light loss peaks 8.6 arcsec from the star in one analysis, within 2 arcsec in another; later dips are shallower"
+362125656,18.4259,"probably a wide pair of stars, 4 arcsec apart; which of the two dims is unclear"
+238028372,9.5211,"81 of 4,095 shuffles did as well; a faint star 6.3 arcsec away could be enough to cause the dip"
+30400822,37.5049,the images fit a faint neighbour slightly better than this star
+325393568,16.1687,"the position is unstable between sectors; odd and even dips differ by 2.5 to 3.1 sigma in some analyses"
+238078013,1.7465,"tentative third signal, weak in Sector 93 alone; more dips are needed"
+339732815,37.1852,the pixels do not show which star dims; the size varies from 1.8 to 2.6 Earths with the method
+366055101,12.8453,"the mass of the companion is unknown, so it may not be a planet"
+317129023,0.5177,"may be a blend, a pulsation or a pair of stars at twice the period; the agent calls it lower priority"
+141822624,22.9546,the light loss peaks about 8 arcsec from the star; a background source is possible
+29778547,9.2277,variable star; precise velocity measurements are needed
+29778547,16.2461,variable star; found only after the 9.23-day dips were removed
+29778547,5.3264,variable star; found only after the 9.23-day dips were removed
+218757121,1.7638,"two almost equally bright stars 0.7 arcsec apart; a brown dwarf, an eclipsing pair of stars or a blend is still possible"
+179578210,23.6458,a faint star 2 arcsec away could be the one that dims; the depth depends on the aperture
+167525987,76.3876,"a grazing pair of stars, an eccentric orbit or foreign light is still possible"
+294329587,45.8527,an eclipsing pair of stars 21 arcsec away disturbs the light; an unresolved source is possible
+141823630,5.7730,the depth varies with the aperture and the year; the size of the star is uncertain
+25131743,9.7705,"the agent calls it low-confidence, with a serious blend risk: Gaia sees the star wobble strongly (RUWE 19.6)"
+49297186,5.7786,the size of the star and the share of foreign light are uncertain; another star lies 3.7 arcsec away
+177311576,19.9602,odd and even dips differ by 2.6 sigma; a blend or a pair of stars is not excluded
+375032231,13.8797,a star 7.1 arcsec away cannot be excluded as the one that dims; the period is close to TESS's own orbit
+349090987,9.5615,a grazing blend needs checking; the star has a second signal at 12.96 days
+383618351,19.5058,unresolved pairs of stars and foreign light are still possible; only seven dips

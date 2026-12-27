@@ -13,7 +13,7 @@
   "eumemic raw detections": 264468,
   "Claybrook 2026": 450,
   "Claybrook 2026, removed": 95,
-  "other": 1
+  "other": 11
  },
  "n": 429,
  "results": [
@@ -38,6 +38,21 @@
    "hits": []
   },
   {
+   "tic_id": 278182105,
+   "period_days": 4.192776928,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 4.192771174047483,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 382480103,
    "period_days": 11.174979,
    "hits": []
@@ -58,9 +73,57 @@
    "hits": []
   },
   {
+   "tic_id": 260505562,
+   "period_days": 21.41434896,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 1",
+     "period": 21.414357,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 402751494,
    "period_days": 10.359531718,
    "hits": []
+  },
+  {
+   "tic_id": 30400822,
+   "period_days": 10.873676919,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "RAVEN unvetted peaks",
+     "name": "",
+     "disposition": "",
+     "period": 2.37866952696362,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 10.873684824929311,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 5.283521550257075,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 158099580,
@@ -83,9 +146,19 @@
    "hits": []
   },
   {
-   "tic_id": 31943185,
-   "period_days": 1.200765959,
-   "hits": []
+   "tic_id": 358401803,
+   "period_days": 16.93803712,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 1",
+     "period": 16.938046,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 287425682,
@@ -135,7 +208,17 @@
   {
    "tic_id": 350861890,
    "period_days": 9.09522,
-   "hits": []
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Gilmore 2026",
+     "name": "https://doi.org/10.5281/zenodo.24076497",
+     "disposition": "published 9 November 2026 as a candidate, false-positive estimate 3.8%",
+     "period": 16.569903,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 118147695,
@@ -264,6 +347,30 @@
    "hits": []
   },
   {
+   "tic_id": 348760393,
+   "period_days": 12.388595835,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 12.388664835544636,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 16.428674964786058,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 339732815,
    "period_days": 37.1852427746,
    "hits": [
@@ -390,19 +497,80 @@
    ]
   },
   {
-   "tic_id": 271693977,
-   "period_days": 8.1834688222,
-   "hits": []
+   "tic_id": 149274228,
+   "period_days": 12.772887888,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 12.772918563642857,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 4.832719744722456,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 26.000544698499375,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 2",
+     "period": 12.772822,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
-   "tic_id": 350144472,
-   "period_days": 8.319132943,
+   "tic_id": 271693977,
+   "period_days": 8.1834688222,
    "hits": []
   },
   {
    "tic_id": 29778547,
    "period_days": 5.32642929,
    "hits": []
+  },
+  {
+   "tic_id": 140510892,
+   "period_days": 3.79771793,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 3.7977093564585713,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 29.213454920931856,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 375058181,
@@ -458,6 +626,39 @@
    "tic_id": 142051754,
    "period_days": 15.21329084,
    "hits": []
+  },
+  {
+   "tic_id": 38845456,
+   "period_days": 3.292318216,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 0.5737621059645532,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 0.9556689420476674,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 3.2922990849637235,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 404927114,
@@ -538,6 +739,21 @@
    "hits": []
   },
   {
+   "tic_id": 279512617,
+   "period_days": 13.56535509,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 2",
+     "period": 13.565231,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 238199852,
    "period_days": 15.197686805,
    "hits": []
@@ -556,6 +772,39 @@
    "tic_id": 309658987,
    "period_days": 18.689324533,
    "hits": []
+  },
+  {
+   "tic_id": 150392106,
+   "period_days": 10.929747408,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 27.74190141712022,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 25.1975915017931,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 10.929772834418172,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 32051894,
@@ -602,6 +851,21 @@
    "hits": []
   },
   {
+   "tic_id": 218757121,
+   "period_days": 1.763827595,
+   "hits": []
+  },
+  {
+   "tic_id": 29778547,
+   "period_days": 9.227698462,
+   "hits": []
+  },
+  {
+   "tic_id": 29778547,
+   "period_days": 16.2460869,
+   "hits": []
+  },
+  {
    "tic_id": 350622784,
    "period_days": 3.839704535,
    "hits": []
@@ -609,6 +873,16 @@
   {
    "tic_id": 219154810,
    "period_days": 1.779699793,
+   "hits": []
+  },
+  {
+   "tic_id": 179578210,
+   "period_days": 23.64584,
+   "hits": []
+  },
+  {
+   "tic_id": 167525987,
+   "period_days": 76.387629083,
    "hits": []
   },
   {
@@ -622,9 +896,94 @@
    "hits": []
   },
   {
+   "tic_id": 294329587,
+   "period_days": 45.852724168,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "RAVEN unvetted peaks",
+     "name": "",
+     "disposition": "",
+     "period": 1.8878121483880284,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "RAVEN unvetted peaks",
+     "name": "",
+     "disposition": "",
+     "period": 7.551432348849365,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "RAVEN unvetted peaks",
+     "name": "",
+     "disposition": "",
+     "period": 0.6292905326668479,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "RAVEN unvetted peaks",
+     "name": "",
+     "disposition": "",
+     "period": 9.438920045201629,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 141823630,
+   "period_days": 5.773000406,
+   "hits": []
+  },
+  {
+   "tic_id": 25131743,
+   "period_days": 9.7705138,
+   "hits": []
+  },
+  {
    "tic_id": 342257016,
    "period_days": 24.80508418,
    "hits": []
+  },
+  {
+   "tic_id": 38699418,
+   "period_days": 4.399283354,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 4.399321656954047,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 0.8822051352201222,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 0.8824505934309476,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 331681714,
@@ -647,6 +1006,11 @@
    "hits": []
   },
   {
+   "tic_id": 49297186,
+   "period_days": 5.778563,
+   "hits": []
+  },
+  {
    "tic_id": 260188852,
    "period_days": 21.107399552,
    "hits": []
@@ -657,8 +1021,43 @@
    "hits": []
   },
   {
+   "tic_id": 177311576,
+   "period_days": 19.96018766,
+   "hits": []
+  },
+  {
    "tic_id": 237049878,
    "period_days": 2.85375982,
+   "hits": []
+  },
+  {
+   "tic_id": 375032231,
+   "period_days": 13.87967368,
+   "hits": []
+  },
+  {
+   "tic_id": 220402658,
+   "period_days": 10.08313407,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 2",
+     "period": 10.083131,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 349090987,
+   "period_days": 9.561474639,
+   "hits": []
+  },
+  {
+   "tic_id": 383618351,
+   "period_days": 19.505771928,
    "hits": []
   },
   {
@@ -667,8 +1066,8 @@
    "hits": []
   },
   {
-   "tic_id": 349569924,
-   "period_days": 13.345262173,
+   "tic_id": 293935877,
+   "period_days": 12.015259186,
    "hits": []
   },
   {
@@ -677,9 +1076,91 @@
    "hits": []
   },
   {
+   "tic_id": 374860018,
+   "period_days": 15.01298942,
+   "hits": []
+  },
+  {
+   "tic_id": 276794187,
+   "period_days": 10.848085115,
+   "hits": []
+  },
+  {
+   "tic_id": 382044045,
+   "period_days": 7.478721382,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026, removed",
+     "name": "",
+     "disposition": "Large radial-velocity variation",
+     "period": 7.478748,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 33833393,
    "period_days": 0.58141294,
    "hits": []
+  },
+  {
+   "tic_id": 382157798,
+   "period_days": 4.537966196,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 4.537984149793111,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 8.309891405871241,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 6.923607234003504,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 33880723,
+   "period_days": 20.673635772,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 3.8069107230623818,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 16.619068292953,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 167657165,
@@ -687,9 +1168,74 @@
    "hits": []
   },
   {
+   "tic_id": 287771034,
+   "period_days": 16.165875949,
+   "hits": []
+  },
+  {
+   "tic_id": 260635427,
+   "period_days": 14.785933097,
+   "hits": []
+  },
+  {
+   "tic_id": 141824304,
+   "period_days": 10.080998244,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 22.586598190124725,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 389747863,
+   "period_days": 26.415804888,
+   "hits": []
+  },
+  {
+   "tic_id": 313725862,
+   "period_days": 7.66830762,
+   "hits": []
+  },
+  {
+   "tic_id": 350096392,
+   "period_days": 8.1380933,
+   "hits": []
+  },
+  {
    "tic_id": 349569924,
    "period_days": 6.81149364,
-   "hits": []
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Nguyen 2026 graded detections",
+     "name": "https://doi.org/10.5281/zenodo.24761665",
+     "disposition": "on Zenodo since 2 December 2026, graded B",
+     "period": 13.345305,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 142145279,
+   "period_days": 24.756141228,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 0.6381913224142646,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 403032242,
@@ -740,11 +1286,6 @@
    "hits": []
   },
   {
-   "tic_id": 1688320944,
-   "period_days": 12.331006151,
-   "hits": []
-  },
-  {
    "tic_id": 119983414,
    "period_days": 0.506752612,
    "hits": []
@@ -772,6 +1313,11 @@
      "sep": 0.0
     }
    ]
+  },
+  {
+   "tic_id": 324430395,
+   "period_days": 10.996161378,
+   "hits": []
   },
   {
    "tic_id": 272551561,
@@ -808,6 +1354,26 @@
    "hits": []
   },
   {
+   "tic_id": 317184081,
+   "period_days": 11.82907333,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "close_nb",
+     "period": 11.82912273593473,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 260608199,
+   "period_days": 10.070061557,
+   "hits": []
+  },
+  {
    "tic_id": 220454555,
    "period_days": 8.872006537,
    "hits": []
@@ -821,6 +1387,64 @@
    "tic_id": 167417860,
    "period_days": 30.787051538,
    "hits": []
+  },
+  {
+   "tic_id": 140599053,
+   "period_days": 7.083918501,
+   "hits": []
+  },
+  {
+   "tic_id": 272288945,
+   "period_days": 14.352586322,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 11.313305708070255,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 5.668045644917286,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 141128586,
+   "period_days": 11.677564875,
+   "hits": []
+  },
+  {
+   "tic_id": 294097454,
+   "period_days": 17.293851377,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 17.29371963522864,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 2",
+     "period": 17.293858,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 341219497,
@@ -838,14 +1462,64 @@
    ]
   },
   {
+   "tic_id": 452667940,
+   "period_days": 6.468865292,
+   "hits": []
+  },
+  {
    "tic_id": 349832255,
    "period_days": 9.337875079,
    "hits": []
   },
   {
+   "tic_id": 84173115,
+   "period_days": 2.769552255,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "close_nb",
+     "period": 2.7695407748421017,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 238226575,
    "period_days": 5.33749432,
    "hits": []
+  },
+  {
+   "tic_id": 150300258,
+   "period_days": 25.451977468,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 25.451819699175523,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 118526614,
+   "period_days": 15.007289983,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 15.007220373568432,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 142018462,
@@ -873,6 +1547,11 @@
    "hits": []
   },
   {
+   "tic_id": 425791008,
+   "period_days": 12.57792726,
+   "hits": []
+  },
+  {
    "tic_id": 38634587,
    "period_days": 10.408248336,
    "hits": []
@@ -885,6 +1564,16 @@
   {
    "tic_id": 349635153,
    "period_days": 10.320972078,
+   "hits": []
+  },
+  {
+   "tic_id": 350157223,
+   "period_days": 28.264511379,
+   "hits": []
+  },
+  {
+   "tic_id": 55453911,
+   "period_days": 29.105139649,
    "hits": []
   },
   {
@@ -908,9 +1597,48 @@
    "hits": []
   },
   {
+   "tic_id": 335562885,
+   "period_days": 5.72595251,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 5.725924403020202,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 287427875,
    "period_days": 0.28158151654191066,
    "hits": []
+  },
+  {
+   "tic_id": 260609301,
+   "period_days": 1.396917363,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 1.3969077658573557,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 28.965083774259405,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 142016767,
@@ -925,6 +1653,11 @@
   {
    "tic_id": 279055811,
    "period_days": 11.773296573,
+   "hits": []
+  },
+  {
+   "tic_id": 207979327,
+   "period_days": 3.767354675,
    "hits": []
   },
   {
@@ -946,6 +1679,39 @@
    "tic_id": 278683576,
    "period_days": 0.4757278086,
    "hits": []
+  },
+  {
+   "tic_id": 32071367,
+   "period_days": 9.052027387,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic candidates",
+     "name": "",
+     "disposition": "C",
+     "period": 6.573683,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 9.05202816568214,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "clean",
+     "period": 6.573705815079952,
+     "ratio": null,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 306507033,
@@ -1006,6 +1772,21 @@
    "tic_id": 388130817,
    "period_days": 17.373642179,
    "hits": []
+  },
+  {
+   "tic_id": 281927623,
+   "period_days": 28.9122282934,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "close_nb",
+     "period": 28.912021575881145,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 361336500,
@@ -1125,6 +1906,21 @@
    "tic_id": 214172951,
    "period_days": 4.302610828,
    "hits": []
+  },
+  {
+   "tic_id": 33736649,
+   "period_days": 18.9955598677,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "no_pixel",
+     "period": 18.99549686659001,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 451392757,
@@ -1653,6 +2449,21 @@
    ]
   },
   {
+   "tic_id": 382471369,
+   "period_days": 22.596147447,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "close_nb",
+     "period": 22.596285352639796,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 76172906,
    "period_days": 57.4803899798,
    "hits": [
@@ -1697,6 +2508,21 @@
    "hits": []
   },
   {
+   "tic_id": 352017589,
+   "period_days": 4.134774042,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "offset",
+     "period": 4.134740218968855,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 324779365,
    "period_days": 5.8310332177,
    "hits": []
@@ -1705,6 +2531,21 @@
    "tic_id": 350929695,
    "period_days": 23.9294267823,
    "hits": []
+  },
+  {
+   "tic_id": 167168633,
+   "period_days": 9.5405261286,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 28.614913406417674,
+     "ratio": 3.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 278989166,
@@ -1732,6 +2573,21 @@
    "hits": []
   },
   {
+   "tic_id": 56279196,
+   "period_days": 3.5130530836,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic vetted detections",
+     "name": "",
+     "disposition": "close_nb",
+     "period": 3.5130833101809955,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 309738126,
    "period_days": 0.6208107205,
    "hits": []
@@ -1740,6 +2596,21 @@
    "tic_id": 177038498,
    "period_days": 4.6980024481,
    "hits": []
+  },
+  {
+   "tic_id": 456570564,
+   "period_days": 6.87186925,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 6.871832837513676,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 55451993,
@@ -1883,6 +2754,21 @@
      "disposition": "",
      "period": 0.7812455557082426,
      "ratio": null,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
+   "tic_id": 305518740,
+   "period_days": 14.682634,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 1",
+     "period": 14.6825,
+     "ratio": 1.0,
      "sep": 0.0
     }
    ]
@@ -2114,34 +3000,31 @@
    ]
   },
   {
-   "tic_id": 32071367,
-   "period_days": 9.052027387,
+   "tic_id": 140511927,
+   "period_days": 12.359106,
    "hits": [
     {
      "kind": "same_star",
-     "list": "eumemic candidates",
-     "name": "",
-     "disposition": "C",
-     "period": 6.573683,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 9.05202816568214,
+     "list": "Benoit on Zenodo",
+     "name": "https://doi.org/10.5281/zenodo.25550018",
+     "disposition": "published 23 December 2026 as a candidate",
+     "period": 12.35912,
      "ratio": 1.0,
      "sep": 0.0
-    },
+    }
+   ]
+  },
+  {
+   "tic_id": 350861890,
+   "period_days": 16.56968592,
+   "hits": [
     {
      "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "clean",
-     "period": 6.573705815079952,
-     "ratio": null,
+     "list": "Gilmore 2026",
+     "name": "https://doi.org/10.5281/zenodo.24076497",
+     "disposition": "published 9 November 2026 as a candidate, false-positive estimate 3.8%",
+     "period": 16.569903,
+     "ratio": 1.0,
      "sep": 0.0
     }
    ]
@@ -2189,21 +3072,6 @@
    ]
   },
   {
-   "tic_id": 278182105,
-   "period_days": 4.192776928,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 4.192771174047483,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
    "tic_id": 345170553,
    "period_days": 7.27264014,
    "hits": [
@@ -2213,48 +3081,6 @@
      "name": "",
      "disposition": "",
      "period": 7.2697,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 149274228,
-   "period_days": 12.772887888,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 12.772918563642857,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 4.832719744722456,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 26.000544698499375,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 2",
-     "period": 12.772822,
      "ratio": 1.0,
      "sep": 0.0
     }
@@ -2291,73 +3117,16 @@
    ]
   },
   {
-   "tic_id": 260505562,
-   "period_days": 21.41434896,
+   "tic_id": 350144472,
+   "period_days": 8.319132943,
    "hits": [
     {
      "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 1",
-     "period": 21.414357,
+     "list": "Nguyen 2026 graded detections",
+     "name": "https://doi.org/10.5281/zenodo.24761665",
+     "disposition": "on Zenodo since 2 December 2026, not graded",
+     "period": 8.319134,
      "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 140510892,
-   "period_days": 3.79771793,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 3.7977093564585713,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 29.213454920931856,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 30400822,
-   "period_days": 10.873676919,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "RAVEN unvetted peaks",
-     "name": "",
-     "disposition": "",
-     "period": 2.37866952696362,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 10.873684824929311,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 5.283521550257075,
-     "ratio": null,
      "sep": 0.0
     }
    ]
@@ -2379,6 +3148,21 @@
    ]
   },
   {
+   "tic_id": 31943185,
+   "period_days": 1.200765959,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Nguyen 2026 graded detections",
+     "name": "https://doi.org/10.5281/zenodo.24761665",
+     "disposition": "on Zenodo since 2 December 2026, graded B",
+     "period": 1.200763,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
+  },
+  {
    "tic_id": 216780294,
    "period_days": 3.78907731,
    "hits": [
@@ -2394,216 +3178,30 @@
    ]
   },
   {
-   "tic_id": 281927623,
-   "period_days": 28.9122282934,
+   "tic_id": 349569924,
+   "period_days": 13.345262173,
    "hits": [
     {
      "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "close_nb",
-     "period": 28.912021575881145,
+     "list": "Nguyen 2026 graded detections",
+     "name": "https://doi.org/10.5281/zenodo.24761665",
+     "disposition": "on Zenodo since 2 December 2026, graded B",
+     "period": 13.345305,
      "ratio": 1.0,
      "sep": 0.0
     }
    ]
   },
   {
-   "tic_id": 257387039,
-   "period_days": 13.35337,
+   "tic_id": 1688320944,
+   "period_days": 12.331006151,
    "hits": [
     {
      "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 13.353646317629714,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 13.00702075832867,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 3.1131402590286457,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 1",
-     "period": 13.353486,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 358401803,
-   "period_days": 16.93803712,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 1",
-     "period": 16.938046,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 220402658,
-   "period_days": 10.08313407,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 2",
-     "period": 10.083131,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 299901612,
-   "period_days": 2.92041468,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "RAVEN unvetted peaks",
-     "name": "",
-     "disposition": "",
-     "period": 4.812876640167791,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 1",
-     "period": 4.812922,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 1",
-     "period": 2.9204052,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 38845456,
-   "period_days": 3.292318216,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 0.5737621059645532,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 0.9556689420476674,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 3.2922990849637235,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 382157798,
-   "period_days": 4.537966196,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 4.537984149793111,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 8.309891405871241,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 6.923607234003504,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 33736649,
-   "period_days": 18.9955598677,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "no_pixel",
-     "period": 18.99549686659001,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 279512617,
-   "period_days": 13.56535509,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 2",
-     "period": 13.565231,
+     "list": "Rahle's dossiers",
+     "name": "https://github.com/brahle/exoplanet-candidates/tree/HEAD/candidates/tic-1688320944-s01",
+     "disposition": "published October 2026 as an unclassified signal",
+     "period": 12.33111,
      "ratio": 1.0,
      "sep": 0.0
     }
@@ -2645,117 +3243,6 @@
    ]
   },
   {
-   "tic_id": 348760393,
-   "period_days": 12.388595835,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 12.388664835544636,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 16.428674964786058,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 150392106,
-   "period_days": 10.929747408,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 27.74190141712022,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 25.1975915017931,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 10.929772834418172,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 294097454,
-   "period_days": 17.293851377,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 17.29371963522864,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 2",
-     "period": 17.293858,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 84173115,
-   "period_days": 2.769552255,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "close_nb",
-     "period": 2.7695407748421017,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 118526614,
-   "period_days": 15.007289983,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 15.007220373568432,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
    "tic_id": 30850170,
    "period_days": 10.960574192,
    "hits": [
@@ -2765,135 +3252,6 @@
      "name": "",
      "disposition": "PC",
      "period": 11.0,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 335562885,
-   "period_days": 5.72595251,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 5.725924403020202,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 260609301,
-   "period_days": 1.396917363,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 1.3969077658573557,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 28.965083774259405,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 382471369,
-   "period_days": 22.596147447,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "close_nb",
-     "period": 22.596285352639796,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 352017589,
-   "period_days": 4.134774042,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 4.134740218968855,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 167168633,
-   "period_days": 9.5405261286,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 28.614913406417674,
-     "ratio": 3.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 56279196,
-   "period_days": 3.5130530836,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "close_nb",
-     "period": 3.5130833101809955,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 456570564,
-   "period_days": 6.87186925,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 6.871832837513676,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 305518740,
-   "period_days": 14.682634,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026",
-     "name": "",
-     "disposition": "Tier 1",
-     "period": 14.6825,
      "ratio": 1.0,
      "sep": 0.0
     }
@@ -2948,31 +3306,6 @@
      "other_tic": "287953383"
     }
    ]
-  },
-  {
-   "tic_id": 218757121,
-   "period_days": 1.763827595,
-   "hits": []
-  },
-  {
-   "tic_id": 140511927,
-   "period_days": 12.359106,
-   "hits": []
-  },
-  {
-   "tic_id": 29778547,
-   "period_days": 9.227698462,
-   "hits": []
-  },
-  {
-   "tic_id": 350861890,
-   "period_days": 16.56968592,
-   "hits": []
-  },
-  {
-   "tic_id": 29778547,
-   "period_days": 16.2460869,
-   "hits": []
   },
   {
    "tic_id": 220429677,
@@ -3049,18 +3382,8 @@
    "hits": []
   },
   {
-   "tic_id": 179578210,
-   "period_days": 23.64584,
-   "hits": []
-  },
-  {
    "tic_id": 149498452,
    "period_days": 11.140826457,
-   "hits": []
-  },
-  {
-   "tic_id": 167525987,
-   "period_days": 76.387629083,
    "hits": []
   },
   {
@@ -3071,7 +3394,17 @@
   {
    "tic_id": 349479247,
    "period_days": 8.508977217,
-   "hits": []
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "Nguyen 2026 graded detections",
+     "name": "https://doi.org/10.5281/zenodo.24761665",
+     "disposition": "on Zenodo since 2 December 2026, not graded",
+     "period": 8.509051,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 217145605,
@@ -3103,48 +3436,6 @@
    ]
   },
   {
-   "tic_id": 294329587,
-   "period_days": 45.852724168,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "RAVEN unvetted peaks",
-     "name": "",
-     "disposition": "",
-     "period": 1.8878121483880284,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "RAVEN unvetted peaks",
-     "name": "",
-     "disposition": "",
-     "period": 7.551432348849365,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "RAVEN unvetted peaks",
-     "name": "",
-     "disposition": "",
-     "period": 0.6292905326668479,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "RAVEN unvetted peaks",
-     "name": "",
-     "disposition": "",
-     "period": 9.438920045201629,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
    "tic_id": 300088693,
    "period_days": 9.073863484,
    "hits": []
@@ -3152,11 +3443,6 @@
   {
    "tic_id": 306274459,
    "period_days": 54.9639134933,
-   "hits": []
-  },
-  {
-   "tic_id": 141823630,
-   "period_days": 5.773000406,
    "hits": []
   },
   {
@@ -3173,11 +3459,6 @@
      "sep": 0.0
     }
    ]
-  },
-  {
-   "tic_id": 25131743,
-   "period_days": 9.7705138,
-   "hits": []
   },
   {
    "tic_id": 30400822,
@@ -3218,39 +3499,6 @@
    "hits": []
   },
   {
-   "tic_id": 38699418,
-   "period_days": 4.399283354,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 4.399321656954047,
-     "ratio": 1.0,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 0.8822051352201222,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 0.8824505934309476,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
    "tic_id": 231089367,
    "period_days": 52.8121271,
    "hits": []
@@ -3278,11 +3526,6 @@
   {
    "tic_id": 381977465,
    "period_days": 23.249132474,
-   "hits": []
-  },
-  {
-   "tic_id": 49297186,
-   "period_days": 5.778563,
    "hits": []
   },
   {
@@ -3324,28 +3567,83 @@
    ]
   },
   {
-   "tic_id": 177311576,
-   "period_days": 19.96018766,
-   "hits": []
+   "tic_id": 257387039,
+   "period_days": 13.35337,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 13.353646317629714,
+     "ratio": 1.0,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 13.00702075832867,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "eumemic raw detections",
+     "name": "",
+     "disposition": "",
+     "period": 3.1131402590286457,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 1",
+     "period": 13.353486,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
-   "tic_id": 375032231,
-   "period_days": 13.87967368,
-   "hits": []
-  },
-  {
-   "tic_id": 349090987,
-   "period_days": 9.561474639,
-   "hits": []
+   "tic_id": 299901612,
+   "period_days": 2.92041468,
+   "hits": [
+    {
+     "kind": "same_star",
+     "list": "RAVEN unvetted peaks",
+     "name": "",
+     "disposition": "",
+     "period": 4.812876640167791,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 1",
+     "period": 4.812922,
+     "ratio": null,
+     "sep": 0.0
+    },
+    {
+     "kind": "same_star",
+     "list": "Claybrook 2026",
+     "name": "",
+     "disposition": "Tier 1",
+     "period": 2.9204052,
+     "ratio": 1.0,
+     "sep": 0.0
+    }
+   ]
   },
   {
    "tic_id": 326268214,
    "period_days": 3.060992591,
-   "hits": []
-  },
-  {
-   "tic_id": 383618351,
-   "period_days": 19.505771928,
    "hits": []
   },
   {
@@ -3366,11 +3664,6 @@
   {
    "tic_id": 350929695,
    "period_days": 11.60318581,
-   "hits": []
-  },
-  {
-   "tic_id": 293935877,
-   "period_days": 12.015259186,
    "hits": []
   },
   {
@@ -3397,31 +3690,6 @@
    "tic_id": 300604537,
    "period_days": 8.68235966,
    "hits": []
-  },
-  {
-   "tic_id": 374860018,
-   "period_days": 15.01298942,
-   "hits": []
-  },
-  {
-   "tic_id": 276794187,
-   "period_days": 10.848085115,
-   "hits": []
-  },
-  {
-   "tic_id": 382044045,
-   "period_days": 7.478721382,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "Claybrook 2026, removed",
-     "name": "",
-     "disposition": "Large radial-velocity variation",
-     "period": 7.478748,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
   },
   {
    "tic_id": 323728876,
@@ -3491,88 +3759,9 @@
    ]
   },
   {
-   "tic_id": 33880723,
-   "period_days": 20.673635772,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 3.8069107230623818,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 16.619068292953,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 287771034,
-   "period_days": 16.165875949,
-   "hits": []
-  },
-  {
-   "tic_id": 260635427,
-   "period_days": 14.785933097,
-   "hits": []
-  },
-  {
-   "tic_id": 141824304,
-   "period_days": 10.080998244,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 22.586598190124725,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
-   "tic_id": 389747863,
-   "period_days": 26.415804888,
-   "hits": []
-  },
-  {
-   "tic_id": 313725862,
-   "period_days": 7.66830762,
-   "hits": []
-  },
-  {
-   "tic_id": 350096392,
-   "period_days": 8.1380933,
-   "hits": []
-  },
-  {
    "tic_id": 446887145,
    "period_days": 3.291068978,
    "hits": []
-  },
-  {
-   "tic_id": 142145279,
-   "period_days": 24.756141228,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 0.6381913224142646,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
   },
   {
    "tic_id": 370247285,
@@ -3635,11 +3824,6 @@
    "hits": []
   },
   {
-   "tic_id": 324430395,
-   "period_days": 10.996161378,
-   "hits": []
-  },
-  {
    "tic_id": 309432477,
    "period_days": 11.97502068,
    "hits": []
@@ -3650,21 +3834,6 @@
    "hits": []
   },
   {
-   "tic_id": 317184081,
-   "period_days": 11.82907333,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "close_nb",
-     "period": 11.82912273593473,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
    "tic_id": 281928518,
    "period_days": 1.216052021,
    "hits": []
@@ -3672,11 +3841,6 @@
   {
    "tic_id": 55557703,
    "period_days": 7.671091028,
-   "hits": []
-  },
-  {
-   "tic_id": 260608199,
-   "period_days": 10.070061557,
    "hits": []
   },
   {
@@ -3690,42 +3854,8 @@
    "hits": []
   },
   {
-   "tic_id": 140599053,
-   "period_days": 7.083918501,
-   "hits": []
-  },
-  {
-   "tic_id": 272288945,
-   "period_days": 14.352586322,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 11.313305708070255,
-     "ratio": null,
-     "sep": 0.0
-    },
-    {
-     "kind": "same_star",
-     "list": "eumemic raw detections",
-     "name": "",
-     "disposition": "",
-     "period": 5.668045644917286,
-     "ratio": null,
-     "sep": 0.0
-    }
-   ]
-  },
-  {
    "tic_id": 141772001,
    "period_days": 23.739562118,
-   "hits": []
-  },
-  {
-   "tic_id": 141128586,
-   "period_days": 11.677564875,
    "hits": []
   },
   {
@@ -3734,29 +3864,9 @@
    "hits": []
   },
   {
-   "tic_id": 452667940,
-   "period_days": 6.468865292,
-   "hits": []
-  },
-  {
    "tic_id": 395926633,
    "period_days": 3.723449614,
    "hits": []
-  },
-  {
-   "tic_id": 150300258,
-   "period_days": 25.451977468,
-   "hits": [
-    {
-     "kind": "same_star",
-     "list": "eumemic vetted detections",
-     "name": "",
-     "disposition": "offset",
-     "period": 25.451819699175523,
-     "ratio": 1.0,
-     "sep": 0.0
-    }
-   ]
   },
   {
    "tic_id": 279511283,
@@ -3821,11 +3931,6 @@
    ]
   },
   {
-   "tic_id": 425791008,
-   "period_days": 12.57792726,
-   "hits": []
-  },
-  {
    "tic_id": 150103436,
    "period_days": 2.568266414,
    "hits": []
@@ -3833,16 +3938,6 @@
   {
    "tic_id": 300137094,
    "period_days": 9.543766724,
-   "hits": []
-  },
-  {
-   "tic_id": 350157223,
-   "period_days": 28.264511379,
-   "hits": []
-  },
-  {
-   "tic_id": 55453911,
-   "period_days": 29.105139649,
    "hits": []
   },
   {
@@ -3906,11 +4001,6 @@
   {
    "tic_id": 141866237,
    "period_days": 5.596064754,
-   "hits": []
-  },
-  {
-   "tic_id": 207979327,
-   "period_days": 3.767354675,
    "hits": []
   },
   {

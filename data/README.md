@@ -4,11 +4,13 @@ Nothing here is secret or special: every observation is public and comes from NA
 
 ## Stored in this folder
 
-- `lightcurves/<TIC>.npz`: brightness over time for 61 stars, averaged into 10-minute steps. They cover every star with a
-  new candidate, TIC 38515255, some others, and five stars with known planets. Arrays: `time` (BTJD, days),
+- `lightcurves/<TIC>.npz`: brightness over time for 62 stars, averaged into 10-minute steps. They cover every star with a
+  new candidate, TIC 38515255 and 29778547, some others, and five stars with known planets. Arrays: `time` (BTJD, days),
   `flux` (1 = normal brightness), `sector`. Made by `code/fetch_lightcurves.py`.
 - `known_planets.jsonl`: five known planets, to test the checker.
 - `other_listings.csv`: signals that a web search found on other people's pages, with links.
+- `agent_doubts.csv`: for the new candidates and the strongest unclear signals, what the agent that found the signal wrote
+  about its weak points, in short words. The full notes are in `results/swarm/BEST_PLANETS_final.jsonl`, field `notes`.
 
 ## Fetched by a script
 

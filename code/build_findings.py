@@ -14,9 +14,11 @@ Labels, first rule that fits:
   new_weaker       passed the session's tests, on no list that was checked, but the second measurement is
                    weaker than that
   partly_checked   passed the light-curve and noise tests; the position test gave no result
-  unclear          a test raised a doubt that nobody resolved
+  unclear          a test raised a doubt that nobody resolved, or only the unreliable pixel test rejected the signal
   not_checked      found in the second swarm run; never vetted
-No label means "planet": nothing here is confirmed by an independent telescope.
+No label means "planet": nothing here is confirmed by an independent telescope, and no signal is free of doubt.
+data/agent_doubts.csv holds, in short words, what the agent that found a signal wrote about its weak points
+(field "notes" in results/swarm/BEST_PLANETS_final.jsonl).
 """
 import csv
 import json
@@ -26,8 +28,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
+# The first pixel tests took the brightest spot of a small image, which was often noise or stray light.
+PIXEL = "rejected only by the pixel test {}, which is unreliable (CONTEXT.md, section 4)"
 WORDS = {
-    "CONFIRMED_OFF_TARGET": "the light is lost at another star, not at this one",
+    "CONFIRMED_OFF_TARGET": "the pixel test of round 1 puts the light loss elsewhere, but it is unreliable",
     "APERTURE_GROWTH": "the dip grows with the aperture, so a neighbour causes it",
     "ECCENTRIC_SECONDARY": "a second dip elsewhere in the orbit: eclipsing pair of stars",
     "HALF_PHASE_SECONDARY": "a second dip half an orbit later: eclipsing pair of stars",
@@ -95,7 +99,7 @@ def same_clock(found, listed, others):
 
 
 # Tables of detections that their own authors did not call candidates.
-RAW = {"RAVEN unvetted peaks": "", "eumemic raw detections": "",
+RAW = {"RAVEN unvetted peaks": "", "eumemic raw detections": "", "Nguyen 2026 graded detections": ", but not one of its candidates",
        "eumemic vetted detections": ", but not one of its candidates"}
 
 
@@ -134,7 +138,7 @@ def earlier():
     for r in json.loads((RES / "sweep_16dec/s93_all_unlisted_bulletproof.json").read_text())["results"]:
         v, g = r["verdict"], r.get("gaia") or {}
         if v == "REJECT_OFF_TARGET":
-            label, why = "false_alarm", "the light is lost at another star, not at this one"
+            label, why = "unclear", PIXEL.format("of 16 December")
         elif v.startswith("REJECT"):
             label, why = "false_alarm", "failed the light-curve tests of the 16 December sweep"
         else:
@@ -171,6 +175,8 @@ def main():
     round2 = index(json.loads((RES / "vetting/level2_redteam_report.json").read_text())["results"])
     fold = index(lines(RES / "recheck_26dec/fold.jsonl"))
     blind = index(lines(RES / "recheck_26dec/blind_search.jsonl"))
+    doubts = index([dict(r, period_days=float(r["period_days"]))
+                    for r in csv.DictReader((ROOT / "data/agent_doubts.csv").open(newline=""))])
     planted = index([r for r in lines(RES / "recheck_26dec/planted.jsonl") if "error" not in r])
     match = index(json.loads((ROOT / "findings/crossmatch.json").read_text())["results"])
     periods = {}
@@ -185,12 +191,14 @@ def main():
         same = [h for h in hits if h["ratio"]]
         name = v.get("verdict", "")
         codes = list(r1.get("kills", [])) + list(r2.get("l2_kills", [])) + list(v.get("caveats", []))
+        pixel_only = name.startswith("KILLED") and codes and all(c.startswith("CONFIRMED_OFF_TARGET") for c in codes)
+        killed = name.startswith("KILLED") and not pixel_only
         if name in ("SUSPECT_L1", "FRAGILE_L2", "DEMOTED_WEAK_PIXELS"):
             codes += list(r1.get("flags", [])) + list(r2.get("l2_warnings", []))
-        why = plain(codes)
+        why = PIXEL.format("of round 1") if pixel_only else plain(codes)
         found = same_clock(b["blind_period"], p, [q for q in periods[tic] if q != p]) if "blind_period" in b else "not run"
         candidate_lists = [h for h in same if h["list"] not in RAW]
-        if tic != 38515255 and (candidate_lists or (same and not name.startswith("KILLED"))):
+        if tic != 38515255 and (candidate_lists or (same and not killed)):
             label, listed = from_lists(same)
             why = listed + (f"; also {why}" if why else "")
         elif tic == 38515255:
@@ -198,8 +206,10 @@ def main():
             why = ("weak in the second measurement (S/N 5.5) and not found by the blind search; the automatic pixel "
                    "test put the light loss beside the star, a later pixel analysis on it; one AI audit says credible "
                    "but unvalidated, would not announce a discovery, the other says likely real but not confirmed")
-        elif name.startswith("KILLED"):
+        elif killed:
             label = "false_alarm"
+        elif pixel_only:
+            label = "unclear"
         elif name.startswith(("TIER0", "TIER1")):
             agrees = first(f, "snr") and f["snr"] >= 7 and found in SAME
             label = "new_candidate" if agrees else "new_weaker"
@@ -212,6 +222,10 @@ def main():
             why = why or "borderline values in the first round"
         else:
             label, why = "not_checked", "second swarm run, never vetted"
+        doubt = doubts(tic, p).get("doubt")
+        if doubt:
+            why += "; doubt noted by the agent that found it: " + doubt
+        codes += [c for c in list(r1.get("flags", [])) + list(r2.get("l2_warnings", [])) if c not in codes]
         rows.append(dict(
             tic_id=tic, period_days=p, label=label, reason=why, session_verdict=name or "none",
             depth_ppm=s["depth_ppm"], radius_earth=first(v, "rp_rearth") or first(
