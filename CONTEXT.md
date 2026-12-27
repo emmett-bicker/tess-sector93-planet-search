@@ -161,7 +161,7 @@ checked whether TESS will be looking at the star then.
    scripts in `code/`. This was done by another AI, with the same TESS observations. It is not an independent telescope.
 
 Weak spots of the vetting:
-- **The automatic pixel tests threw out good signals.** They take the brightest spot of a small image, and in many cases
+- **The automatic pixel tests threw out signals that may be real.** They take the brightest spot of a small image, and in many cases
   that was noise or stray light, not the star. In round 1 the rejected spots lie as far from the star as randomly chosen
   pixels would: half of them beyond 78 arcsec, where chance gives 76. 39 swarm signals and 21 earlier ones
   were rejected by nothing else, so they never got a better image test. They are `unclear` now, unless someone else's list
