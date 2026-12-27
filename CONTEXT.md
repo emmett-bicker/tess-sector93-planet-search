@@ -205,9 +205,9 @@ they are 2.6, 3.6 and 3.5 times as wide as Earth.
 | ExoFOP, TESS objects of interest | 8,198 | fetched 26 December 2026 |
 | ExoFOP, community candidates | 5,139 | fetched 26 December 2026 |
 | T16 search, [Roth et al. 2026](https://arxiv.org/abs/2604.18579) | 11,143 | covers sectors 1 to 13 only |
-| [RAVEN](https://doi.org/10.5281/zenodo.19661443) | 2,170 vetted, 14,815 unvetted | |
+| [RAVEN](https://zenodo.org/records/19661443) | 2,170 vetted, 14,815 unvetted | |
 | Faint-star search, [Lastovka et al. 2026](https://arxiv.org/abs/2610.28518) | 1,376 | three small fields only |
-| Claybrook, [first posted 23 December 2026](https://doi.org/10.5281/zenodo.25648885) | 450, and 95 removed | an informal catalogue on Zenodo |
+| Claybrook, [version of 26 December 2026](https://doi.org/10.5281/zenodo.25648885) | 450, and 95 removed | an informal catalogue on Zenodo, first version 30 November 2026 |
 | [eumemic/exoplanets](https://github.com/eumemic/exoplanets) | 2,990 graded, 13,516 vetted, 264,468 raw | an informal search of 4 million stars, public since October 2026 |
 | [skydex.org](https://skydex.org) | 1,579 pages and their files | searched for every star number |
 | VSX, Gaia DR3 and TESS eclipsing pairs, DTARPS, DIAMANTE, Olmschenk et al. 2021 | asked by position | through VizieR |
@@ -317,8 +317,8 @@ Next steps, most useful first:
 3. Run the vetting on the 30 unvetted signals that reach S/N 7.
 4. Repeat the failed pixel test for the 28 partly checked ones.
 5. Watch TIC 38515255 in March 2027.
-6. Compare again with new lists before any announcement. Two of the best signals here appeared in someone else's
-   catalogue on 23 December 2026, six days after this search had found them.
+6. Compare again with new lists before any announcement. Two of the best signals here appeared in a new version
+   of Claybrook's catalogue on 23 December 2026, six days after this search had found them.
 
 Credits: NASA's TESS mission and the MAST archive; the MIT Quick-Look Pipeline; the NASA Exoplanet Archive; ExoFOP-TESS;
 ESA's Gaia mission; VizieR. The search, the vetting and this file were made by AI models directed by the owner of this repository.

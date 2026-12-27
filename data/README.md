@@ -17,7 +17,7 @@ Nothing here is secret or special: every observation is public and comes from NA
 | What | How | Source |
 |---|---|---|
 | Light curve of any other star | `python code/fetch_lightcurves.py <TIC>` (1 to 2 s per star) | [QLP at NASA's MAST archive](https://archive.stsci.edu/hlsp/qlp), [doi:10.17909/t9-r086-e880](https://doi.org/10.17909/t9-r086-e880) |
-| NASA and ExoFOP planet lists, RAVEN, Lastovka et al., Claybrook, eumemic | `python code/crossmatch_catalogs.py --download` (about 60 MB, into `data/catalogs/`) | [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu), [ExoFOP](https://exofop.ipac.caltech.edu/tess/), [RAVEN](https://doi.org/10.5281/zenodo.19661443), [Lastovka et al.](https://doi.org/10.5281/zenodo.23504163), [Claybrook](https://doi.org/10.5281/zenodo.25648885), [eumemic/exoplanets](https://github.com/eumemic/exoplanets) |
+| NASA and ExoFOP planet lists, RAVEN, Lastovka et al., Claybrook, eumemic | `python code/crossmatch_catalogs.py --download` (about 60 MB, into `data/catalogs/`) | [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu), [ExoFOP](https://exofop.ipac.caltech.edu/tess/), [RAVEN](https://zenodo.org/records/19661443), [Lastovka et al.](https://doi.org/10.5281/zenodo.23504163), [Claybrook](https://doi.org/10.5281/zenodo.25648885), [eumemic/exoplanets](https://github.com/eumemic/exoplanets) |
 | Known variable stars and older searches | `python code/check_variable_stars.py` | [VizieR](https://vizier.cfa.harvard.edu) |
 
 ## Fetched by hand
