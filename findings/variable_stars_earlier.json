@@ -1,0 +1,43 @@
+{
+ "positions": 94,
+ "objects_within_60_arcsec": {
+  "VSX": 52,
+  "Gaia DR3 eclipsing binaries": 10,
+  "TESS eclipsing binaries (Prsa+ 2022)": 3,
+  "DTARPS (Melton+ 2024)": 0,
+  "DIAMANTE (Montalto+ 2020)": 0,
+  "Olmschenk+ 2021": 0
+ },
+ "same_period": [
+  {
+   "tic_id": 255567460,
+   "period_days": 6.898255,
+   "list": "TESS eclipsing binaries (Prsa+ 2022)",
+   "name": "0255567460",
+   "type": "",
+   "listed_period": 13.7963311,
+   "ratio": 2,
+   "sep": 0.007
+  },
+  {
+   "tic_id": 260536927,
+   "period_days": 5.729678,
+   "list": "TESS eclipsing binaries (Prsa+ 2022)",
+   "name": "0260536927",
+   "type": "",
+   "listed_period": 5.729652,
+   "ratio": 1,
+   "sep": 0.012
+  },
+  {
+   "tic_id": 344031627,
+   "period_days": 4.019879,
+   "list": "TESS eclipsing binaries (Prsa+ 2022)",
+   "name": "0344031627",
+   "type": "",
+   "listed_period": 4.0184211,
+   "ratio": 1,
+   "sep": 0.01
+  }
+ ]
+}

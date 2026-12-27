@@ -1,0 +1,5884 @@
+{
+  "n_evaluated": 269,
+  "verdict_counts": {
+    "ELIMINATED": 121,
+    "SURVIVOR_SILVER": 94,
+    "SUSPECT": 50,
+    "SURVIVOR_GOLD": 4
+  },
+  "kill_categories": [
+    [
+      "CONFIRMED_OFF",
+      50
+    ],
+    [
+      "ECCENTRIC_SECONDARY",
+      30
+    ],
+    [
+      "WEAK_OR",
+      29
+    ],
+    [
+      "ODD_EVEN",
+      26
+    ],
+    [
+      "FAILS_PERMUTATION",
+      22
+    ],
+    [
+      "SINGLE_EVENT",
+      16
+    ],
+    [
+      "HALF_PHASE",
+      6
+    ],
+    [
+      "APERTURE_GROWTH",
+      5
+    ],
+    [
+      "INCONSISTENT_SECTORS",
+      4
+    ],
+    [
+      "ELLIPSOIDAL_BINARY",
+      2
+    ],
+    [
+      "FAILS_LEAVE",
+      1
+    ]
+  ],
+  "results": [
+    {
+      "tic_id": 167364017,
+      "period_days": 177.747835381,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_4.6",
+        "SINGLE_EVENT_DOMINATED_0.2"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.72as_dG3.02"
+      ],
+      "depth_ppm": 8173.1,
+      "rp_rearth": 2.58,
+      "insol_earth": 0.05,
+      "stack_snr": 4.64,
+      "loso_snr": 0.22,
+      "odd_even_sigma": null,
+      "half_phi_snr": -0.84,
+      "flat_frac": 0.551,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 38515255,
+      "period_days": 142.79073842,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 322.9,
+      "rp_rearth": 1.23,
+      "insol_earth": 0.509,
+      "stack_snr": 9.71,
+      "loso_snr": 8.11,
+      "odd_even_sigma": 0.98,
+      "half_phi_snr": 0.68,
+      "flat_frac": 0.593,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.89,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 339732815,
+      "period_days": 37.1852427746,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.84as_dG6.09"
+      ],
+      "depth_ppm": 1438.9,
+      "rp_rearth": 2.15,
+      "insol_earth": 1.656,
+      "stack_snr": 9.07,
+      "loso_snr": 8.38,
+      "odd_even_sigma": 1.26,
+      "half_phi_snr": -4.15,
+      "flat_frac": 0.836,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 13.6,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 292298253,
+      "period_days": 41.32580414,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.61as_dG3.93"
+      ],
+      "depth_ppm": 1431.8,
+      "rp_rearth": 2.89,
+      "insol_earth": 3.036,
+      "stack_snr": 11.01,
+      "loso_snr": 8.66,
+      "odd_even_sigma": 1.62,
+      "half_phi_snr": -0.42,
+      "flat_frac": 0.747,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 10.6,
+      "ruwe": 1.14,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 142145279,
+      "period_days": 24.756141228,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_55.1as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.26as_dG3.72"
+      ],
+      "depth_ppm": 917.5,
+      "rp_rearth": 1.96,
+      "insol_earth": 3.394,
+      "stack_snr": 7.34,
+      "loso_snr": 7.0,
+      "odd_even_sigma": 0.27,
+      "half_phi_snr": -0.01,
+      "flat_frac": 0.641,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 272288945,
+      "period_days": 14.352586322,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_66.5as"
+      ],
+      "flags": [],
+      "depth_ppm": 932.6,
+      "rp_rearth": 1.45,
+      "insol_earth": 3.587,
+      "stack_snr": 7.34,
+      "loso_snr": 6.77,
+      "odd_even_sigma": 0.17,
+      "half_phi_snr": -2.95,
+      "flat_frac": 0.009,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 404927114,
+      "period_days": 12.950403275,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.67as_dG6.39"
+      ],
+      "depth_ppm": 1774.3,
+      "rp_rearth": 2.03,
+      "insol_earth": 4.004,
+      "stack_snr": 9.6,
+      "loso_snr": 8.01,
+      "odd_even_sigma": 1.44,
+      "half_phi_snr": 1.2,
+      "flat_frac": 0.575,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 167417860,
+      "period_days": 30.787051538,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.82as_dG6.77"
+      ],
+      "depth_ppm": 950.9,
+      "rp_rearth": 2.16,
+      "insol_earth": 4.07,
+      "stack_snr": 6.69,
+      "loso_snr": 6.35,
+      "odd_even_sigma": 2.15,
+      "half_phi_snr": -0.61,
+      "flat_frac": 0.462,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.0,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 231089367,
+      "period_days": 52.8121271,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.0sig"
+      ],
+      "flags": [],
+      "depth_ppm": 1121.4,
+      "rp_rearth": 2.68,
+      "insol_earth": 4.18,
+      "stack_snr": 13.81,
+      "loso_snr": 10.83,
+      "odd_even_sigma": 3.05,
+      "half_phi_snr": -3.28,
+      "flat_frac": 0.886,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.11,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 307231430,
+      "period_days": 20.005045463,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_3.5",
+        "SINGLE_EVENT_DOMINATED_2.3"
+      ],
+      "flags": [
+        "HIGH_RUWE_1.48",
+        "CLOSE_NEIGHBOR_4.99as_dG3.64"
+      ],
+      "depth_ppm": 13171.1,
+      "rp_rearth": 8.2,
+      "insol_earth": 4.337,
+      "stack_snr": 3.54,
+      "loso_snr": 2.08,
+      "odd_even_sigma": 0.9,
+      "half_phi_snr": 0.34,
+      "flat_frac": 0.682,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 4.2,
+      "ruwe": 1.48,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 33880723,
+      "period_days": 20.673635772,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_78.5as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.65as_dG6.33"
+      ],
+      "depth_ppm": 877.9,
+      "rp_rearth": 1.88,
+      "insol_earth": 4.504,
+      "stack_snr": 5.8,
+      "loso_snr": 5.38,
+      "odd_even_sigma": 0.61,
+      "half_phi_snr": -1.29,
+      "flat_frac": 0.161,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0331
+    },
+    {
+      "tic_id": 287425682,
+      "period_days": 139.94792272618486,
+      "verdict": "SURVIVOR_GOLD",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 4101.7,
+      "rp_rearth": 7.88,
+      "insol_earth": 4.797,
+      "stack_snr": 14.28,
+      "loso_snr": 11.4,
+      "odd_even_sigma": 0.26,
+      "half_phi_snr": -3.17,
+      "flat_frac": 0.569,
+      "n_on_target_px": 3,
+      "best_px_offset_as": 3.2,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141866237,
+      "period_days": 5.596064754,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_2.5",
+        "SINGLE_EVENT_DOMINATED_2.2"
+      ],
+      "flags": [],
+      "depth_ppm": 1189.3,
+      "rp_rearth": 0.91,
+      "insol_earth": 5.046,
+      "stack_snr": 2.47,
+      "loso_snr": 1.96,
+      "odd_even_sigma": 1.03,
+      "half_phi_snr": 1.27,
+      "flat_frac": 0.89,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 348760393,
+      "period_days": 12.388595835,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.63as_dG6.25"
+      ],
+      "depth_ppm": 808.6,
+      "rp_rearth": 1.6,
+      "insol_earth": 5.442,
+      "stack_snr": 8.69,
+      "loso_snr": 7.78,
+      "odd_even_sigma": 0.37,
+      "half_phi_snr": 1.0,
+      "flat_frac": 0.557,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.25,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 261135741,
+      "period_days": 10.323929263,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.49as_dG5.82"
+      ],
+      "depth_ppm": 983.2,
+      "rp_rearth": 1.56,
+      "insol_earth": 5.453,
+      "stack_snr": 6.96,
+      "loso_snr": 6.42,
+      "odd_even_sigma": 0.35,
+      "half_phi_snr": -0.66,
+      "flat_frac": 0.413,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 14.3,
+      "ruwe": 1.02,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 345170553,
+      "period_days": 7.27264014,
+      "verdict": "SURVIVOR_GOLD",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 21208.1,
+      "rp_rearth": 5.78,
+      "insol_earth": 5.655,
+      "stack_snr": 15.95,
+      "loso_snr": 13.24,
+      "odd_even_sigma": 2.06,
+      "half_phi_snr": -2.29,
+      "flat_frac": 0.795,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 3.0,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141270248,
+      "period_days": 11.181970165,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.53as_dG3.15"
+      ],
+      "depth_ppm": 881.1,
+      "rp_rearth": 1.58,
+      "insol_earth": 6.088,
+      "stack_snr": 7.39,
+      "loso_snr": 6.77,
+      "odd_even_sigma": 1.81,
+      "half_phi_snr": 2.46,
+      "flat_frac": 0.484,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.0,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 38681609,
+      "period_days": 10.918528134,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.74as_dG2.33"
+      ],
+      "depth_ppm": 1890.6,
+      "rp_rearth": 2.36,
+      "insol_earth": 6.654,
+      "stack_snr": 18.02,
+      "loso_snr": 16.32,
+      "odd_even_sigma": 1.07,
+      "half_phi_snr": -1.52,
+      "flat_frac": 0.837,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.15,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 257387039,
+      "period_days": 13.35337,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_14.6sig_phi0.80"
+      ],
+      "flags": [],
+      "depth_ppm": 1701.4,
+      "rp_rearth": 2.44,
+      "insol_earth": 6.725,
+      "stack_snr": 12.53,
+      "loso_snr": 10.25,
+      "odd_even_sigma": 1.56,
+      "half_phi_snr": 2.25,
+      "flat_frac": 0.269,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.18,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 350157223,
+      "period_days": 28.264511379,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_99.3as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.71as_dG3.23"
+      ],
+      "depth_ppm": 572.6,
+      "rp_rearth": 1.72,
+      "insol_earth": 6.949,
+      "stack_snr": 7.65,
+      "loso_snr": 6.55,
+      "odd_even_sigma": 0.47,
+      "half_phi_snr": 2.24,
+      "flat_frac": 0.379,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.15,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 149274228,
+      "period_days": 12.772887888,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.46as_dG4.28"
+      ],
+      "depth_ppm": 1399.2,
+      "rp_rearth": 2.16,
+      "insol_earth": 6.961,
+      "stack_snr": 13.85,
+      "loso_snr": 13.19,
+      "odd_even_sigma": 0.79,
+      "half_phi_snr": -2.55,
+      "flat_frac": 0.423,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 2.0,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 150392106,
+      "period_days": 10.929747408,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 985.8,
+      "rp_rearth": 1.68,
+      "insol_earth": 6.969,
+      "stack_snr": 8.74,
+      "loso_snr": 8.19,
+      "odd_even_sigma": 2.58,
+      "half_phi_snr": 2.37,
+      "flat_frac": 0.513,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 342257016,
+      "period_days": 24.80508418,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.34as_dG5.31"
+      ],
+      "depth_ppm": 1133.6,
+      "rp_rearth": 2.55,
+      "insol_earth": 7.136,
+      "stack_snr": 14.87,
+      "loso_snr": 11.15,
+      "odd_even_sigma": 0.48,
+      "half_phi_snr": -1.7,
+      "flat_frac": 0.336,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 9.5,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 294786549,
+      "period_days": 12.209343776,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.28as_dG4.71"
+      ],
+      "depth_ppm": 1471.5,
+      "rp_rearth": 2.22,
+      "insol_earth": 7.295,
+      "stack_snr": 7.64,
+      "loso_snr": 6.84,
+      "odd_even_sigma": 1.76,
+      "half_phi_snr": 0.34,
+      "flat_frac": 0.581,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 14.3,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 382157798,
+      "period_days": 4.537966196,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 493.1,
+      "rp_rearth": 0.72,
+      "insol_earth": 7.433,
+      "stack_snr": 5.7,
+      "loso_snr": 5.28,
+      "odd_even_sigma": 0.54,
+      "half_phi_snr": 0.49,
+      "flat_frac": 0.149,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.23,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 304275783,
+      "period_days": 9.41457087,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_3.2",
+        "SINGLE_EVENT_DOMINATED_2.6"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.48as_dG6.0"
+      ],
+      "depth_ppm": 2246.6,
+      "rp_rearth": 2.54,
+      "insol_earth": 7.445,
+      "stack_snr": 3.23,
+      "loso_snr": 1.89,
+      "odd_even_sigma": 1.74,
+      "half_phi_snr": 0.28,
+      "flat_frac": 0.653,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 30850170,
+      "period_days": 10.960574192,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.25as_dG5.07"
+      ],
+      "depth_ppm": 1911.6,
+      "rp_rearth": 2.63,
+      "insol_earth": 7.877,
+      "stack_snr": 8.22,
+      "loso_snr": 7.4,
+      "odd_even_sigma": 1.36,
+      "half_phi_snr": -4.61,
+      "flat_frac": 0.738,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 294329587,
+      "period_days": 45.852724168,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_86.5as"
+      ],
+      "flags": [],
+      "depth_ppm": 661.6,
+      "rp_rearth": 2.25,
+      "insol_earth": 8.368,
+      "stack_snr": 12.74,
+      "loso_snr": 11.58,
+      "odd_even_sigma": 0.6,
+      "half_phi_snr": -2.1,
+      "flat_frac": 0.67,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 382044045,
+      "period_days": 7.478721382,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1622.5,
+      "rp_rearth": 1.96,
+      "insol_earth": 8.376,
+      "stack_snr": 7.43,
+      "loso_snr": 6.47,
+      "odd_even_sigma": 0.08,
+      "half_phi_snr": -0.55,
+      "flat_frac": 0.411,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 220402658,
+      "period_days": 10.08313407,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.48as_dG6.07"
+      ],
+      "depth_ppm": 2307.7,
+      "rp_rearth": 2.66,
+      "insol_earth": 8.687,
+      "stack_snr": 9.44,
+      "loso_snr": 8.52,
+      "odd_even_sigma": 0.27,
+      "half_phi_snr": 0.4,
+      "flat_frac": 0.804,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.07,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 118147695,
+      "period_days": 44.142677787,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.47as_dG6.03"
+      ],
+      "depth_ppm": 3002.3,
+      "rp_rearth": 4.8,
+      "insol_earth": 8.924,
+      "stack_snr": 10.75,
+      "loso_snr": 7.91,
+      "odd_even_sigma": 0.33,
+      "half_phi_snr": -2.46,
+      "flat_frac": 0.883,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 4.6,
+      "ruwe": 0.93,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 348992015,
+      "period_days": 20.941207302,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.09as_dG4.13"
+      ],
+      "depth_ppm": 1512.8,
+      "rp_rearth": 3.09,
+      "insol_earth": 10.289,
+      "stack_snr": 11.99,
+      "loso_snr": 9.75,
+      "odd_even_sigma": 0.3,
+      "half_phi_snr": 2.96,
+      "flat_frac": 0.306,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.99,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 324430395,
+      "period_days": 10.996161378,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_70.9as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.05as_dG3.13"
+      ],
+      "depth_ppm": 16370.7,
+      "rp_rearth": 8.41,
+      "insol_earth": 10.435,
+      "stack_snr": 8.15,
+      "loso_snr": 5.91,
+      "odd_even_sigma": 1.59,
+      "half_phi_snr": 2.84,
+      "flat_frac": 0.366,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 287438823,
+      "period_days": 3.86546783,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_1.4",
+        "SINGLE_EVENT_DOMINATED_1.1",
+        "INCONSISTENT_SECTORS_25of40",
+        "FAILS_PERMUTATION_NULL_p0.066"
+      ],
+      "flags": [
+        "HIGH_GAIA_RVERR_7.2kms",
+        "CLOSE_NEIGHBOR_2.81as_dG4.49"
+      ],
+      "depth_ppm": 192.6,
+      "rp_rearth": 0.48,
+      "insol_earth": 10.72,
+      "stack_snr": 1.37,
+      "loso_snr": 0.77,
+      "odd_even_sigma": 0.98,
+      "half_phi_snr": -3.25,
+      "flat_frac": 0.47,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.14,
+      "p_perm": 0.0661
+    },
+    {
+      "tic_id": 260188852,
+      "period_days": 21.107399552,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.95as_dG7.17"
+      ],
+      "depth_ppm": 579.4,
+      "rp_rearth": 1.75,
+      "insol_earth": 10.929,
+      "stack_snr": 9.38,
+      "loso_snr": 8.42,
+      "odd_even_sigma": 1.44,
+      "half_phi_snr": -1.54,
+      "flat_frac": 0.357,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.08,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 167525987,
+      "period_days": 76.387629083,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_48.6as"
+      ],
+      "flags": [],
+      "depth_ppm": 790.7,
+      "rp_rearth": 3.46,
+      "insol_earth": 10.956,
+      "stack_snr": 14.84,
+      "loso_snr": 12.93,
+      "odd_even_sigma": 2.43,
+      "half_phi_snr": -1.3,
+      "flat_frac": 0.884,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.75,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 150300258,
+      "period_days": 25.451977468,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_89.9as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.39as_dG4.91"
+      ],
+      "depth_ppm": 667.2,
+      "rp_rearth": 1.97,
+      "insol_earth": 10.985,
+      "stack_snr": 7.84,
+      "loso_snr": 7.01,
+      "odd_even_sigma": 2.36,
+      "half_phi_snr": -1.42,
+      "flat_frac": 0.586,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 260814618,
+      "period_days": 9.411207147123067,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_2.0",
+        "SINGLE_EVENT_DOMINATED_0.9",
+        "FAILS_PERMUTATION_NULL_p0.083",
+        "CONFIRMED_OFF_TARGET_BLEND_116.0as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.95as_dG3.38"
+      ],
+      "depth_ppm": 5161.6,
+      "rp_rearth": 4.21,
+      "insol_earth": 11.022,
+      "stack_snr": 1.97,
+      "loso_snr": 1.13,
+      "odd_even_sigma": 2.37,
+      "half_phi_snr": 0.34,
+      "flat_frac": 0.331,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.96,
+      "p_perm": 0.0826
+    },
+    {
+      "tic_id": 365080867,
+      "period_days": 5.558945132,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.94as_dG4.46"
+      ],
+      "depth_ppm": 11203.3,
+      "rp_rearth": 5.04,
+      "insol_earth": 11.312,
+      "stack_snr": 11.81,
+      "loso_snr": 7.78,
+      "odd_even_sigma": 0.34,
+      "half_phi_snr": 0.19,
+      "flat_frac": 0.271,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.6,
+      "ruwe": 1.18,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141772001,
+      "period_days": 23.739562118,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_23.0sig_phi0.70",
+        "APERTURE_GROWTH_BLEND_19.28x"
+      ],
+      "flags": [],
+      "depth_ppm": 799.3,
+      "rp_rearth": 2.17,
+      "insol_earth": 11.339,
+      "stack_snr": 8.16,
+      "loso_snr": 7.56,
+      "odd_even_sigma": 0.34,
+      "half_phi_snr": -0.22,
+      "flat_frac": 0.371,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.09,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 140511927,
+      "period_days": 12.359106,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_101.7as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.62as_dG3.72"
+      ],
+      "depth_ppm": 4811.7,
+      "rp_rearth": 4.98,
+      "insol_earth": 11.458,
+      "stack_snr": 19.81,
+      "loso_snr": 18.5,
+      "odd_even_sigma": 1.02,
+      "half_phi_snr": -0.44,
+      "flat_frac": 0.719,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.12,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 30400822,
+      "period_days": 37.504915272,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.76as_dG7.53"
+      ],
+      "depth_ppm": 659.6,
+      "rp_rearth": 2.37,
+      "insol_earth": 11.722,
+      "stack_snr": 9.65,
+      "loso_snr": 8.82,
+      "odd_even_sigma": 0.78,
+      "half_phi_snr": -0.51,
+      "flat_frac": 0.647,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 6.4,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 299801633,
+      "period_days": 15.702862185,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_7.3sig",
+        "ECCENTRIC_SECONDARY_EB_6.9sig_phi0.23"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.25as_dG6.94"
+      ],
+      "depth_ppm": 1101.4,
+      "rp_rearth": 2.48,
+      "insol_earth": 11.968,
+      "stack_snr": 21.6,
+      "loso_snr": 19.67,
+      "odd_even_sigma": 7.28,
+      "half_phi_snr": 0.66,
+      "flat_frac": 0.668,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.15,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 55455103,
+      "period_days": 37.7409615809,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1007.7,
+      "rp_rearth": 2.96,
+      "insol_earth": 12.039,
+      "stack_snr": 9.44,
+      "loso_snr": 8.07,
+      "odd_even_sigma": 1.35,
+      "half_phi_snr": -0.51,
+      "flat_frac": 0.73,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 1.3,
+      "ruwe": 0.94,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 382028286,
+      "period_days": 42.521637639,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.5as_dG3.78"
+      ],
+      "depth_ppm": 689.7,
+      "rp_rearth": 2.59,
+      "insol_earth": 12.322,
+      "stack_snr": 9.95,
+      "loso_snr": 9.0,
+      "odd_even_sigma": 0.53,
+      "half_phi_snr": -1.34,
+      "flat_frac": 0.336,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 9.0,
+      "ruwe": 1.1,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 294097454,
+      "period_days": 17.293851377,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_28.8as"
+      ],
+      "flags": [],
+      "depth_ppm": 373.8,
+      "rp_rearth": 1.39,
+      "insol_earth": 12.657,
+      "stack_snr": 10.17,
+      "loso_snr": 9.51,
+      "odd_even_sigma": 2.27,
+      "half_phi_snr": 0.79,
+      "flat_frac": 0.684,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.09,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141270248,
+      "period_days": 6.160982,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.53as_dG3.15"
+      ],
+      "depth_ppm": 1096.5,
+      "rp_rearth": 1.76,
+      "insol_earth": 13.477,
+      "stack_snr": 9.78,
+      "loso_snr": 9.32,
+      "odd_even_sigma": 0.37,
+      "half_phi_snr": 0.56,
+      "flat_frac": 0.822,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.0,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 1209435208,
+      "period_days": 8.840843948,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.72as_dG-0.03"
+      ],
+      "depth_ppm": 12762.5,
+      "rp_rearth": 7.27,
+      "insol_earth": 13.702,
+      "stack_snr": 6.56,
+      "loso_snr": 4.84,
+      "odd_even_sigma": 1.17,
+      "half_phi_snr": 0.88,
+      "flat_frac": 0.499,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.93,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 300137094,
+      "period_days": 9.543766724,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.1sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.85as_dG4.42"
+      ],
+      "depth_ppm": 878.1,
+      "rp_rearth": 2.04,
+      "insol_earth": 13.932,
+      "stack_snr": 6.64,
+      "loso_snr": 6.03,
+      "odd_even_sigma": 3.13,
+      "half_phi_snr": -0.92,
+      "flat_frac": 0.647,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 238199852,
+      "period_days": 15.197686805,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1280.2,
+      "rp_rearth": 2.7,
+      "insol_earth": 14.025,
+      "stack_snr": 8.07,
+      "loso_snr": 7.47,
+      "odd_even_sigma": 0.35,
+      "half_phi_snr": -10.43,
+      "flat_frac": 0.834,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141822624,
+      "period_days": 50.58417,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.71as_dG5.1"
+      ],
+      "depth_ppm": 1094.6,
+      "rp_rearth": 3.66,
+      "insol_earth": 14.243,
+      "stack_snr": 11.23,
+      "loso_snr": 9.41,
+      "odd_even_sigma": 2.62,
+      "half_phi_snr": 0.65,
+      "flat_frac": 0.53,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 3.7,
+      "ruwe": 0.9,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 32069019,
+      "period_days": 34.964349033,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 537.1,
+      "rp_rearth": 2.23,
+      "insol_earth": 14.375,
+      "stack_snr": 6.89,
+      "loso_snr": 6.34,
+      "odd_even_sigma": 1.61,
+      "half_phi_snr": 0.1,
+      "flat_frac": 0.778,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 33880723,
+      "period_days": 8.58521254,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.65as_dG6.33"
+      ],
+      "depth_ppm": 789.2,
+      "rp_rearth": 1.78,
+      "insol_earth": 14.538,
+      "stack_snr": 7.7,
+      "loso_snr": 7.17,
+      "odd_even_sigma": 1.07,
+      "half_phi_snr": 2.09,
+      "flat_frac": 0.551,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 294671640,
+      "period_days": 3.993063787,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.42as_dG4.42"
+      ],
+      "depth_ppm": 2774.9,
+      "rp_rearth": 2.61,
+      "insol_earth": 15.541,
+      "stack_snr": 12.0,
+      "loso_snr": 10.77,
+      "odd_even_sigma": 1.19,
+      "half_phi_snr": -0.11,
+      "flat_frac": 0.677,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.11,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 456151362,
+      "period_days": 1.7066162828,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_1.4",
+        "SINGLE_EVENT_DOMINATED_1.1",
+        "FAILS_PERMUTATION_NULL_p0.141"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.75as_dG1.78"
+      ],
+      "depth_ppm": 1370.1,
+      "rp_rearth": 0.92,
+      "insol_earth": 16.174,
+      "stack_snr": 1.4,
+      "loso_snr": 0.71,
+      "odd_even_sigma": 1.06,
+      "half_phi_snr": -0.05,
+      "flat_frac": 0.677,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.1405
+    },
+    {
+      "tic_id": 272551561,
+      "period_days": 7.65272017,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "HIGH_RUWE_1.82",
+        "CLOSE_NEIGHBOR_2.13as_dG3.43"
+      ],
+      "depth_ppm": 1127.5,
+      "rp_rearth": 2.11,
+      "insol_earth": 16.194,
+      "stack_snr": 10.31,
+      "loso_snr": 8.28,
+      "odd_even_sigma": 1.53,
+      "half_phi_snr": 2.06,
+      "flat_frac": 0.632,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.82,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 38586511,
+      "period_days": 15.160872224,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1019.4,
+      "rp_rearth": 2.32,
+      "insol_earth": 16.697,
+      "stack_snr": 8.3,
+      "loso_snr": 7.91,
+      "odd_even_sigma": 1.9,
+      "half_phi_snr": 2.27,
+      "flat_frac": 0.363,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.9,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 375032231,
+      "period_days": 13.87967368,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_104.8as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.66as_dG3.03"
+      ],
+      "depth_ppm": 1252.4,
+      "rp_rearth": 2.75,
+      "insol_earth": 17.171,
+      "stack_snr": 8.81,
+      "loso_snr": 8.03,
+      "odd_even_sigma": 0.82,
+      "half_phi_snr": -1.93,
+      "flat_frac": 0.681,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.0,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 177080436,
+      "period_days": 11.140499413,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 564.1,
+      "rp_rearth": 1.77,
+      "insol_earth": 17.516,
+      "stack_snr": 7.73,
+      "loso_snr": 6.76,
+      "odd_even_sigma": 1.42,
+      "half_phi_snr": 1.6,
+      "flat_frac": 0.813,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.07,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 426016682,
+      "period_days": 6.79286499,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "INCONSISTENT_SECTORS_9of14",
+        "FAILS_PERMUTATION_NULL_p0.058",
+        "ODD_EVEN_EB_4.7sig",
+        "HALF_PHASE_SECONDARY_EB_4.1sig",
+        "CONFIRMED_OFF_TARGET_BLEND_50.9as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.32as_dG6.76"
+      ],
+      "depth_ppm": 513.0,
+      "rp_rearth": 1.15,
+      "insol_earth": 17.809,
+      "stack_snr": 6.51,
+      "loso_snr": 4.6,
+      "odd_even_sigma": 4.65,
+      "half_phi_snr": 4.13,
+      "flat_frac": 0.926,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.29,
+      "p_perm": 0.0579
+    },
+    {
+      "tic_id": 30194759,
+      "period_days": 10.243115925,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.95as_dG5.69"
+      ],
+      "depth_ppm": 542.6,
+      "rp_rearth": 1.77,
+      "insol_earth": 18.858,
+      "stack_snr": 11.14,
+      "loso_snr": 10.27,
+      "odd_even_sigma": 1.63,
+      "half_phi_snr": 0.77,
+      "flat_frac": 0.451,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 60741232,
+      "period_days": 35.06040346,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.97as_dG5.35"
+      ],
+      "depth_ppm": 5280.5,
+      "rp_rearth": 7.73,
+      "insol_earth": 19.054,
+      "stack_snr": 6.13,
+      "loso_snr": 4.35,
+      "odd_even_sigma": 0.27,
+      "half_phi_snr": 0.57,
+      "flat_frac": 0.938,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 3.1,
+      "ruwe": 0.93,
+      "p_perm": 0.0125
+    },
+    {
+      "tic_id": 381977465,
+      "period_days": 23.249132474,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_8.9sig_phi0.62"
+      ],
+      "flags": [],
+      "depth_ppm": 581.5,
+      "rp_rearth": 2.05,
+      "insol_earth": 19.352,
+      "stack_snr": 13.48,
+      "loso_snr": 12.03,
+      "odd_even_sigma": 0.42,
+      "half_phi_snr": -0.37,
+      "flat_frac": 0.701,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.07,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 374860018,
+      "period_days": 15.01298942,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_103.0as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_15.0as_dG3.93"
+      ],
+      "depth_ppm": 1074.1,
+      "rp_rearth": 2.55,
+      "insol_earth": 19.782,
+      "stack_snr": 8.82,
+      "loso_snr": 7.8,
+      "odd_even_sigma": 0.04,
+      "half_phi_snr": -0.72,
+      "flat_frac": 0.643,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 279512617,
+      "period_days": 13.56535509,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.67as_dG3.99"
+      ],
+      "depth_ppm": 710.8,
+      "rp_rearth": 2.0,
+      "insol_earth": 21.23,
+      "stack_snr": 10.25,
+      "loso_snr": 9.48,
+      "odd_even_sigma": 0.17,
+      "half_phi_snr": -1.36,
+      "flat_frac": 0.353,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.99,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 299801633,
+      "period_days": 10.18215885,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_4.0sig",
+        "ECCENTRIC_SECONDARY_EB_17.2sig_phi0.30"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.25as_dG6.94"
+      ],
+      "depth_ppm": 849.0,
+      "rp_rearth": 2.17,
+      "insol_earth": 21.324,
+      "stack_snr": 43.22,
+      "loso_snr": 13.21,
+      "odd_even_sigma": 3.98,
+      "half_phi_snr": 1.28,
+      "flat_frac": 0.655,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.15,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 220423277,
+      "period_days": 36.193320509,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 389.4,
+      "rp_rearth": 2.16,
+      "insol_earth": 21.919,
+      "stack_snr": 8.17,
+      "loso_snr": 7.01,
+      "odd_even_sigma": 1.1,
+      "half_phi_snr": -0.06,
+      "flat_frac": 0.517,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 3.4,
+      "ruwe": 0.84,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 260505562,
+      "period_days": 21.41434896,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 867.0,
+      "rp_rearth": 2.57,
+      "insol_earth": 22.199,
+      "stack_snr": 13.81,
+      "loso_snr": 12.69,
+      "odd_even_sigma": 0.56,
+      "half_phi_snr": 0.99,
+      "flat_frac": 0.79,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141824304,
+      "period_days": 38.004927,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ELLIPSOIDAL_BINARY_11.2sig",
+        "CONFIRMED_OFF_TARGET_BLEND_67.8as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.11as_dG6.59"
+      ],
+      "depth_ppm": 677.6,
+      "rp_rearth": 2.9,
+      "insol_earth": 22.248,
+      "stack_snr": 10.91,
+      "loso_snr": 8.39,
+      "odd_even_sigma": 1.04,
+      "half_phi_snr": -0.26,
+      "flat_frac": 0.788,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 55453911,
+      "period_days": 29.105139649,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_96.1as"
+      ],
+      "flags": [
+        "HIGH_RUWE_1.74",
+        "CLOSE_NEIGHBOR_6.75as_dG7.62"
+      ],
+      "depth_ppm": 510.6,
+      "rp_rearth": 2.17,
+      "insol_earth": 22.296,
+      "stack_snr": 7.58,
+      "loso_snr": 6.95,
+      "odd_even_sigma": 0.97,
+      "half_phi_snr": 2.22,
+      "flat_frac": 0.312,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.74,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 238226575,
+      "period_days": 12.888284599,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 524.3,
+      "rp_rearth": 1.72,
+      "insol_earth": 23.215,
+      "stack_snr": 7.92,
+      "loso_snr": 7.22,
+      "odd_even_sigma": 1.56,
+      "half_phi_snr": 2.14,
+      "flat_frac": 0.475,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 158099580,
+      "period_days": 21.60116572,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.62as_dG5.57"
+      ],
+      "depth_ppm": 1066.9,
+      "rp_rearth": 2.99,
+      "insol_earth": 23.537,
+      "stack_snr": 15.59,
+      "loso_snr": 11.27,
+      "odd_even_sigma": 0.01,
+      "half_phi_snr": 0.41,
+      "flat_frac": 0.432,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.9,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 140510892,
+      "period_days": 3.79771793,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1050.6,
+      "rp_rearth": 1.82,
+      "insol_earth": 24.254,
+      "stack_snr": 8.89,
+      "loso_snr": 8.09,
+      "odd_even_sigma": 0.23,
+      "half_phi_snr": -1.34,
+      "flat_frac": 0.57,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 309616710,
+      "period_days": 21.687466711,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_6.6sig_phi0.55"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.02as_dG7.12"
+      ],
+      "depth_ppm": 543.7,
+      "rp_rearth": 2.18,
+      "insol_earth": 24.297,
+      "stack_snr": 16.88,
+      "loso_snr": 16.05,
+      "odd_even_sigma": 1.93,
+      "half_phi_snr": 0,
+      "flat_frac": 0.557,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 13.6,
+      "ruwe": 1.11,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 149274228,
+      "period_days": 4.83275,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_25.0sig_phi0.30"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.46as_dG4.28"
+      ],
+      "depth_ppm": 602.3,
+      "rp_rearth": 1.42,
+      "insol_earth": 25.438,
+      "stack_snr": 11.22,
+      "loso_snr": 9.86,
+      "odd_even_sigma": 0.46,
+      "half_phi_snr": 2.79,
+      "flat_frac": 0.439,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 140969780,
+      "period_days": 23.3271216301,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_8.4sig_phi0.65"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.8as_dG7.89"
+      ],
+      "depth_ppm": 624.3,
+      "rp_rearth": 2.27,
+      "insol_earth": 25.44,
+      "stack_snr": 9.41,
+      "loso_snr": 8.81,
+      "odd_even_sigma": 1.21,
+      "half_phi_snr": -0.79,
+      "flat_frac": 0.312,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 260188852,
+      "period_days": 11.143768165,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.95as_dG7.17"
+      ],
+      "depth_ppm": 276.8,
+      "rp_rearth": 1.21,
+      "insol_earth": 25.611,
+      "stack_snr": 8.33,
+      "loso_snr": 7.71,
+      "odd_even_sigma": 1.07,
+      "half_phi_snr": 0.16,
+      "flat_frac": 0.542,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.08,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 309432477,
+      "period_days": 11.97502068,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_12.3sig_phi0.72"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.93as_dG6.49"
+      ],
+      "depth_ppm": 1268.6,
+      "rp_rearth": 2.59,
+      "insol_earth": 27.362,
+      "stack_snr": 7.07,
+      "loso_snr": 6.11,
+      "odd_even_sigma": 0.88,
+      "half_phi_snr": 3.05,
+      "flat_frac": 0.009,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.17,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 287425682,
+      "period_days": 37.50736253053512,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 2384.6,
+      "rp_rearth": 6.01,
+      "insol_earth": 27.76,
+      "stack_snr": 15.41,
+      "loso_snr": 13.69,
+      "odd_even_sigma": 2.21,
+      "half_phi_snr": 2.15,
+      "flat_frac": 0.403,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 4.3,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 348844334,
+      "period_days": 7.437557227,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_23.9sig_phi0.28"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.13as_dG5.4"
+      ],
+      "depth_ppm": 6273.5,
+      "rp_rearth": 5.99,
+      "insol_earth": 28.653,
+      "stack_snr": 14.74,
+      "loso_snr": 11.76,
+      "odd_even_sigma": 0.96,
+      "half_phi_snr": -3.57,
+      "flat_frac": 0.54,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 350861890,
+      "period_days": 16.56968592,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "APERTURE_GROWTH_BLEND_1.90x"
+      ],
+      "flags": [],
+      "depth_ppm": 684.9,
+      "rp_rearth": 2.33,
+      "insol_earth": 30.78,
+      "stack_snr": 23.62,
+      "loso_snr": 21.89,
+      "odd_even_sigma": 2.37,
+      "half_phi_snr": -0.37,
+      "flat_frac": 0.439,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 177311576,
+      "period_days": 19.96018766,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_62.0as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_8.77as_dG5.97"
+      ],
+      "depth_ppm": 1016.3,
+      "rp_rearth": 2.96,
+      "insol_earth": 31.65,
+      "stack_snr": 11.55,
+      "loso_snr": 10.03,
+      "odd_even_sigma": 2.46,
+      "half_phi_snr": 0.99,
+      "flat_frac": 0.288,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.93,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 350932577,
+      "period_days": 17.39189633,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "APERTURE_GROWTH_BLEND_6.22x"
+      ],
+      "flags": [],
+      "depth_ppm": 1277.7,
+      "rp_rearth": 3.36,
+      "insol_earth": 32.002,
+      "stack_snr": 11.56,
+      "loso_snr": 9.22,
+      "odd_even_sigma": 2.72,
+      "half_phi_snr": -3.18,
+      "flat_frac": 0.395,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 317184081,
+      "period_days": 11.82907333,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_80.2as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.45as_dG6.73"
+      ],
+      "depth_ppm": 1071.5,
+      "rp_rearth": 2.61,
+      "insol_earth": 32.162,
+      "stack_snr": 11.13,
+      "loso_snr": 8.63,
+      "odd_even_sigma": 0.76,
+      "half_phi_snr": 0.68,
+      "flat_frac": 0.72,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.09,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 167657165,
+      "period_days": 2.793552137,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "GRAZING_SHAPE_flat0.21",
+        "CLOSE_NEIGHBOR_6.14as_dG5.27"
+      ],
+      "depth_ppm": 2067.9,
+      "rp_rearth": 2.47,
+      "insol_earth": 33.237,
+      "stack_snr": 7.85,
+      "loso_snr": 7.25,
+      "odd_even_sigma": 0.67,
+      "half_phi_snr": 0.43,
+      "flat_frac": 0.212,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.09,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 38699418,
+      "period_days": 4.399283354,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_73.5as"
+      ],
+      "flags": [],
+      "depth_ppm": 992.9,
+      "rp_rearth": 2.0,
+      "insol_earth": 33.972,
+      "stack_snr": 10.53,
+      "loso_snr": 9.72,
+      "odd_even_sigma": 0.83,
+      "half_phi_snr": -0.64,
+      "flat_frac": 0.048,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.11,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 306274459,
+      "period_days": 54.9639134933,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_6.1sig_phi0.55"
+      ],
+      "flags": [],
+      "depth_ppm": 2231.0,
+      "rp_rearth": 7.64,
+      "insol_earth": 34.309,
+      "stack_snr": 10.18,
+      "loso_snr": 7.51,
+      "odd_even_sigma": 0.27,
+      "half_phi_snr": 1.32,
+      "flat_frac": 0.625,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 8.9,
+      "ruwe": 1.06,
+      "p_perm": 0.0084
+    },
+    {
+      "tic_id": 300088693,
+      "period_days": 9.073863484,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.4sig"
+      ],
+      "flags": [
+        "HIGH_GAIA_RVERR_14.1kms",
+        "CLOSE_NEIGHBOR_5.23as_dG6.05"
+      ],
+      "depth_ppm": 689.6,
+      "rp_rearth": 2.07,
+      "insol_earth": 36.879,
+      "stack_snr": 10.5,
+      "loso_snr": 9.91,
+      "odd_even_sigma": 3.38,
+      "half_phi_snr": -0.02,
+      "flat_frac": 0.752,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.14,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 260608199,
+      "period_days": 10.070061557,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_78.0as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.97as_dG5.92"
+      ],
+      "depth_ppm": 908.0,
+      "rp_rearth": 2.44,
+      "insol_earth": 37.33,
+      "stack_snr": 7.36,
+      "loso_snr": 6.8,
+      "odd_even_sigma": 0.59,
+      "half_phi_snr": -5.75,
+      "flat_frac": 0.771,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 358401803,
+      "period_days": 16.93803712,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 782.6,
+      "rp_rearth": 2.57,
+      "insol_earth": 37.653,
+      "stack_snr": 10.45,
+      "loso_snr": 9.29,
+      "odd_even_sigma": 0.79,
+      "half_phi_snr": -0.55,
+      "flat_frac": 0.003,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 349832255,
+      "period_days": 9.337875079,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "MARGINAL_HALF_PHASE_3.5sig",
+        "CLOSE_NEIGHBOR_1.85as_dG1.81"
+      ],
+      "depth_ppm": 835.6,
+      "rp_rearth": 2.32,
+      "insol_earth": 38.602,
+      "stack_snr": 8.62,
+      "loso_snr": 8.34,
+      "odd_even_sigma": 2.36,
+      "half_phi_snr": 3.47,
+      "flat_frac": 0.7,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 142018462,
+      "period_days": 3.970857095,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "HIGH_GAIA_RVERR_5.4kms",
+        "CLOSE_NEIGHBOR_3.75as_dG0.34"
+      ],
+      "depth_ppm": 1734.2,
+      "rp_rearth": 2.74,
+      "insol_earth": 39.045,
+      "stack_snr": 6.64,
+      "loso_snr": 5.98,
+      "odd_even_sigma": 0.09,
+      "half_phi_snr": 0.34,
+      "flat_frac": 0.398,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 118526614,
+      "period_days": 15.007289983,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 440.4,
+      "rp_rearth": 1.86,
+      "insol_earth": 39.271,
+      "stack_snr": 6.04,
+      "loso_snr": 3.92,
+      "odd_even_sigma": 0.59,
+      "half_phi_snr": 0.63,
+      "flat_frac": 0.516,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 238894198,
+      "period_days": 8.71428,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.58as_dG6.8"
+      ],
+      "depth_ppm": 1495.9,
+      "rp_rearth": 2.95,
+      "insol_earth": 39.389,
+      "stack_snr": 11.96,
+      "loso_snr": 9.44,
+      "odd_even_sigma": 2.6,
+      "half_phi_snr": 0.02,
+      "flat_frac": 0.748,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.0,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 331681714,
+      "period_days": 49.39023618,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "GRAZING_SHAPE_flat0.09",
+        "CLOSE_NEIGHBOR_2.19as_dG6.59"
+      ],
+      "depth_ppm": 2120.2,
+      "rp_rearth": 7.73,
+      "insol_earth": 39.714,
+      "stack_snr": 11.14,
+      "loso_snr": 3.78,
+      "odd_even_sigma": null,
+      "half_phi_snr": -1.89,
+      "flat_frac": 0.086,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 9.1,
+      "ruwe": 1.07,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 238078013,
+      "period_days": 13.31227,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.65as_dG6.12"
+      ],
+      "depth_ppm": 822.4,
+      "rp_rearth": 2.48,
+      "insol_earth": 40.376,
+      "stack_snr": 13.39,
+      "loso_snr": 11.9,
+      "odd_even_sigma": 1.25,
+      "half_phi_snr": 0.41,
+      "flat_frac": 0.766,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 287771034,
+      "period_days": 16.165875949,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_72.8as"
+      ],
+      "flags": [],
+      "depth_ppm": 1390.3,
+      "rp_rearth": 3.38,
+      "insol_earth": 40.749,
+      "stack_snr": 10.62,
+      "loso_snr": 9.7,
+      "odd_even_sigma": 0.89,
+      "half_phi_snr": -0.26,
+      "flat_frac": 0.83,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141822624,
+      "period_days": 22.954576,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.71as_dG5.1"
+      ],
+      "depth_ppm": 379.2,
+      "rp_rearth": 2.16,
+      "insol_earth": 40.843,
+      "stack_snr": 5.94,
+      "loso_snr": 5.39,
+      "odd_even_sigma": 0.08,
+      "half_phi_snr": -0.32,
+      "flat_frac": 0.503,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 7.2,
+      "ruwe": 0.9,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 55455103,
+      "period_days": 15.090903383,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 569.3,
+      "rp_rearth": 2.23,
+      "insol_earth": 40.869,
+      "stack_snr": 7.7,
+      "loso_snr": 6.93,
+      "odd_even_sigma": 0.5,
+      "half_phi_snr": -0.66,
+      "flat_frac": 0.205,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 349569924,
+      "period_days": 13.345262173,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "HIGH_RUWE_1.44",
+        "CLOSE_NEIGHBOR_1.72as_dG3.27"
+      ],
+      "depth_ppm": 245.5,
+      "rp_rearth": 1.49,
+      "insol_earth": 41.171,
+      "stack_snr": 8.87,
+      "loso_snr": 7.88,
+      "odd_even_sigma": 1.97,
+      "half_phi_snr": -2.14,
+      "flat_frac": 0.576,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 13.8,
+      "ruwe": 1.44,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 276794187,
+      "period_days": 10.848085115,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_69.1as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.71as_dG5.26"
+      ],
+      "depth_ppm": 1120.5,
+      "rp_rearth": 2.66,
+      "insol_earth": 42.841,
+      "stack_snr": 10.76,
+      "loso_snr": 7.41,
+      "odd_even_sigma": 0.71,
+      "half_phi_snr": 0.27,
+      "flat_frac": 0.357,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 38845456,
+      "period_days": 3.292318216,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 587.2,
+      "rp_rearth": 1.35,
+      "insol_earth": 42.936,
+      "stack_snr": 8.19,
+      "loso_snr": 7.6,
+      "odd_even_sigma": 0.44,
+      "half_phi_snr": 1.17,
+      "flat_frac": 0.252,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 269763163,
+      "period_days": 13.414949,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 413.0,
+      "rp_rearth": 1.91,
+      "insol_earth": 43.588,
+      "stack_snr": 7.52,
+      "loso_snr": 6.43,
+      "odd_even_sigma": 0.96,
+      "half_phi_snr": 2.75,
+      "flat_frac": 0.365,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 13.0,
+      "ruwe": 1.13,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 140510892,
+      "period_days": 2.44494016,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_4.7"
+      ],
+      "flags": [],
+      "depth_ppm": 302.9,
+      "rp_rearth": 0.97,
+      "insol_earth": 43.631,
+      "stack_snr": 4.69,
+      "loso_snr": 4.27,
+      "odd_even_sigma": 2.62,
+      "half_phi_snr": 1.09,
+      "flat_frac": 0.434,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 29778547,
+      "period_days": 16.2460869,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_83.5as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.33as_dG6.54"
+      ],
+      "depth_ppm": 1381.7,
+      "rp_rearth": 3.54,
+      "insol_earth": 44.032,
+      "stack_snr": 19.55,
+      "loso_snr": 18.55,
+      "odd_even_sigma": 2.96,
+      "half_phi_snr": 0.85,
+      "flat_frac": 0.773,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141824304,
+      "period_days": 22.5867,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ELLIPSOIDAL_BINARY_7.4sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.11as_dG6.59"
+      ],
+      "depth_ppm": 440.3,
+      "rp_rearth": 2.34,
+      "insol_earth": 44.524,
+      "stack_snr": 9.43,
+      "loso_snr": 8.87,
+      "odd_even_sigma": 2.71,
+      "half_phi_snr": -0.89,
+      "flat_frac": 0.396,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 269849102,
+      "period_days": 3.3603122,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.32as_dG5.19"
+      ],
+      "depth_ppm": 9144.9,
+      "rp_rearth": 5.86,
+      "insol_earth": 46.231,
+      "stack_snr": 17.0,
+      "loso_snr": 14.97,
+      "odd_even_sigma": 1.72,
+      "half_phi_snr": 0.26,
+      "flat_frac": 0.37,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 3.7,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 38634587,
+      "period_days": 10.408248336,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 756.9,
+      "rp_rearth": 2.27,
+      "insol_earth": 48.488,
+      "stack_snr": 7.16,
+      "loso_snr": 6.66,
+      "odd_even_sigma": 1.26,
+      "half_phi_snr": -0.32,
+      "flat_frac": 0.011,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 282085577,
+      "period_days": 8.25311684,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.58as_dG7.1"
+      ],
+      "depth_ppm": 839.7,
+      "rp_rearth": 2.21,
+      "insol_earth": 48.763,
+      "stack_snr": 11.12,
+      "loso_snr": 9.94,
+      "odd_even_sigma": 1.91,
+      "half_phi_snr": 1.8,
+      "flat_frac": 0.008,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.11,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 176932433,
+      "period_days": 7.57339,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_7.5sig_phi0.55"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.09as_dG2.63"
+      ],
+      "depth_ppm": 756.8,
+      "rp_rearth": 2.22,
+      "insol_earth": 49.916,
+      "stack_snr": 7.31,
+      "loso_snr": 6.51,
+      "odd_even_sigma": 0.31,
+      "half_phi_snr": -0.95,
+      "flat_frac": 0.128,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0496
+    },
+    {
+      "tic_id": 278731052,
+      "period_days": 1.854496909,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_4.5"
+      ],
+      "flags": [],
+      "depth_ppm": 279.3,
+      "rp_rearth": 0.93,
+      "insol_earth": 49.965,
+      "stack_snr": 4.54,
+      "loso_snr": 3.93,
+      "odd_even_sigma": 0.29,
+      "half_phi_snr": -9.24,
+      "flat_frac": 0.15,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.09,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 271725587,
+      "period_days": 20.7608515664,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 3254.3,
+      "rp_rearth": 6.29,
+      "insol_earth": 52.11,
+      "stack_snr": 26.03,
+      "loso_snr": 25.09,
+      "odd_even_sigma": 0.11,
+      "half_phi_snr": -0.5,
+      "flat_frac": 0.441,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 8.2,
+      "ruwe": 1.18,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 260078689,
+      "period_days": 45.53757982,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1029.7,
+      "rp_rearth": 6.5,
+      "insol_earth": 52.387,
+      "stack_snr": 12.38,
+      "loso_snr": 9.44,
+      "odd_even_sigma": 1.61,
+      "half_phi_snr": -2.66,
+      "flat_frac": 0.203,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 4.5,
+      "ruwe": 1.1,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 1688320944,
+      "period_days": 12.331006151,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 2355.5,
+      "rp_rearth": 4.61,
+      "insol_earth": 54.666,
+      "stack_snr": 10.7,
+      "loso_snr": 7.41,
+      "odd_even_sigma": 1.01,
+      "half_phi_snr": 0.34,
+      "flat_frac": 0.64,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 270557202,
+      "period_days": 11.340969243,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.19as_dG2.13"
+      ],
+      "depth_ppm": 861.6,
+      "rp_rearth": 2.59,
+      "insol_earth": 55.084,
+      "stack_snr": 7.97,
+      "loso_snr": 6.74,
+      "odd_even_sigma": 0.0,
+      "half_phi_snr": -2.05,
+      "flat_frac": 0.488,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.04,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 325393568,
+      "period_days": 16.168704066,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 375.5,
+      "rp_rearth": 2.13,
+      "insol_earth": 55.888,
+      "stack_snr": 8.48,
+      "loso_snr": 6.47,
+      "odd_even_sigma": 1.29,
+      "half_phi_snr": 1.9,
+      "flat_frac": 0.509,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 10.9,
+      "ruwe": 0.93,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 167570339,
+      "period_days": 14.023579755,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.77as_dG4.93"
+      ],
+      "depth_ppm": 757.3,
+      "rp_rearth": 2.8,
+      "insol_earth": 58.896,
+      "stack_snr": 10.39,
+      "loso_snr": 9.5,
+      "odd_even_sigma": 0.3,
+      "half_phi_snr": 0.19,
+      "flat_frac": 0.864,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 446877790,
+      "period_days": 2.443786272,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.05as_dG3.81"
+      ],
+      "depth_ppm": 19064.5,
+      "rp_rearth": 9.64,
+      "insol_earth": 59.568,
+      "stack_snr": 10.45,
+      "loso_snr": 8.3,
+      "odd_even_sigma": 0.51,
+      "half_phi_snr": 2.76,
+      "flat_frac": 0.367,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 3.5,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 30400822,
+      "period_days": 10.873676919,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.76as_dG7.53"
+      ],
+      "depth_ppm": 586.6,
+      "rp_rearth": 2.24,
+      "insol_earth": 61.087,
+      "stack_snr": 10.29,
+      "loso_snr": 9.77,
+      "odd_even_sigma": 0.02,
+      "half_phi_snr": 1.91,
+      "flat_frac": 0.45,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141128586,
+      "period_days": 11.677564875,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_86.3as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.58as_dG6.47"
+      ],
+      "depth_ppm": 313.6,
+      "rp_rearth": 1.72,
+      "insol_earth": 61.3,
+      "stack_snr": 7.05,
+      "loso_snr": 6.62,
+      "odd_even_sigma": 2.37,
+      "half_phi_snr": -0.8,
+      "flat_frac": 0.545,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 142051754,
+      "period_days": 15.21329084,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.84as_dG7.14"
+      ],
+      "depth_ppm": 734.6,
+      "rp_rearth": 2.92,
+      "insol_earth": 63.808,
+      "stack_snr": 9.69,
+      "loso_snr": 8.98,
+      "odd_even_sigma": 2.14,
+      "half_phi_snr": -0.21,
+      "flat_frac": 0.312,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.92,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 364537554,
+      "period_days": 17.996920679,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_2.9",
+        "SINGLE_EVENT_DOMINATED_2.3",
+        "INCONSISTENT_SECTORS_22of36",
+        "FAILS_PERMUTATION_NULL_p0.132",
+        "ODD_EVEN_EB_3.9sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.52as_dG7.99"
+      ],
+      "depth_ppm": 218.9,
+      "rp_rearth": 1.73,
+      "insol_earth": 65.355,
+      "stack_snr": 2.93,
+      "loso_snr": 2.53,
+      "odd_even_sigma": 3.91,
+      "half_phi_snr": -2.08,
+      "flat_frac": 0.606,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 3.9,
+      "ruwe": 1.1,
+      "p_perm": 0.1322
+    },
+    {
+      "tic_id": 279511283,
+      "period_days": 6.46444816,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_8.6sig_phi0.42",
+        "CONFIRMED_OFF_TARGET_BLEND_97.0as"
+      ],
+      "flags": [],
+      "depth_ppm": 2222.5,
+      "rp_rearth": 3.92,
+      "insol_earth": 67.535,
+      "stack_snr": 22.58,
+      "loso_snr": 20.76,
+      "odd_even_sigma": 0.7,
+      "half_phi_snr": 0.65,
+      "flat_frac": 0.372,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 350861890,
+      "period_days": 9.09522,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 199.9,
+      "rp_rearth": 1.26,
+      "insol_earth": 68.487,
+      "stack_snr": 9.31,
+      "loso_snr": 8.52,
+      "odd_even_sigma": 0.19,
+      "half_phi_snr": -2.61,
+      "flat_frac": 0.465,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.6,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 40714926,
+      "period_days": 8.997283074,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.89as_dG7.15"
+      ],
+      "depth_ppm": 978.5,
+      "rp_rearth": 2.98,
+      "insol_earth": 69.969,
+      "stack_snr": 17.28,
+      "loso_snr": 15.82,
+      "odd_even_sigma": 2.3,
+      "half_phi_snr": -2.48,
+      "flat_frac": 0.539,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.92,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 349090987,
+      "period_days": 12.9617773,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_4.7",
+        "ECCENTRIC_SECONDARY_EB_7.7sig_phi0.40",
+        "CONFIRMED_OFF_TARGET_BLEND_90.7as"
+      ],
+      "flags": [],
+      "depth_ppm": 573.7,
+      "rp_rearth": 2.68,
+      "insol_earth": 70.183,
+      "stack_snr": 4.67,
+      "loso_snr": 3.54,
+      "odd_even_sigma": 1.07,
+      "half_phi_snr": -1.67,
+      "flat_frac": 0.399,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0413
+    },
+    {
+      "tic_id": 140599053,
+      "period_days": 7.083918501,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_72.2as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.86as_dG1.88"
+      ],
+      "depth_ppm": 794.4,
+      "rp_rearth": 2.23,
+      "insol_earth": 71.484,
+      "stack_snr": 8.59,
+      "loso_snr": 7.91,
+      "odd_even_sigma": 1.53,
+      "half_phi_snr": -2.77,
+      "flat_frac": 0.42,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.91,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 294614093,
+      "period_days": 12.092952177,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_4.7",
+        "SINGLE_EVENT_DOMINATED_3.1",
+        "ODD_EVEN_EB_3.3sig",
+        "ECCENTRIC_SECONDARY_EB_32.9sig_phi0.45",
+        "APERTURE_GROWTH_BLEND_2.50x"
+      ],
+      "flags": [],
+      "depth_ppm": 311.9,
+      "rp_rearth": 1.71,
+      "insol_earth": 71.594,
+      "stack_snr": 4.74,
+      "loso_snr": 2.75,
+      "odd_even_sigma": 3.34,
+      "half_phi_snr": -2.77,
+      "flat_frac": 0.682,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.9,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 238894198,
+      "period_days": 5.56309489,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_7.2sig_phi0.15"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.58as_dG6.8"
+      ],
+      "depth_ppm": 1858.1,
+      "rp_rearth": 3.29,
+      "insol_earth": 71.658,
+      "stack_snr": 15.65,
+      "loso_snr": 12.68,
+      "odd_even_sigma": 1.05,
+      "half_phi_snr": -2.34,
+      "flat_frac": 0.756,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 350096392,
+      "period_days": 8.1380933,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_88.4as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.11as_dG4.51"
+      ],
+      "depth_ppm": 808.9,
+      "rp_rearth": 2.48,
+      "insol_earth": 72.319,
+      "stack_snr": 10.24,
+      "loso_snr": 9.51,
+      "odd_even_sigma": 0.14,
+      "half_phi_snr": -1.32,
+      "flat_frac": 0.807,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 179578210,
+      "period_days": 23.64584,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_43.3as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.82as_dG6.54"
+      ],
+      "depth_ppm": 1090.3,
+      "rp_rearth": 4.27,
+      "insol_earth": 72.517,
+      "stack_snr": 13.98,
+      "loso_snr": 11.38,
+      "odd_even_sigma": 1.51,
+      "half_phi_snr": -0.19,
+      "flat_frac": 0.032,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.89,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 238226575,
+      "period_days": 5.33749432,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 484.6,
+      "rp_rearth": 1.66,
+      "insol_earth": 75.206,
+      "stack_snr": 11.2,
+      "loso_snr": 5.94,
+      "odd_even_sigma": 2.82,
+      "half_phi_snr": -1.33,
+      "flat_frac": 0.647,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 150102041,
+      "period_days": 3.69446349,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.07as_dG7.25"
+      ],
+      "depth_ppm": 702.2,
+      "rp_rearth": 2.0,
+      "insol_earth": 78.698,
+      "stack_snr": 11.32,
+      "loso_snr": 9.8,
+      "odd_even_sigma": 0.53,
+      "half_phi_snr": -0.11,
+      "flat_frac": 0.689,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 6.1,
+      "ruwe": 1.1,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 260635427,
+      "period_days": 14.785933097,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_96.5as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.8as_dG6.46"
+      ],
+      "depth_ppm": 321.2,
+      "rp_rearth": 2.17,
+      "insol_earth": 79.454,
+      "stack_snr": 9.9,
+      "loso_snr": 8.99,
+      "odd_even_sigma": 0.25,
+      "half_phi_snr": -0.12,
+      "flat_frac": 0.794,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.32,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 349479247,
+      "period_days": 8.508977217,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_9.6sig_phi0.85",
+        "CONFIRMED_OFF_TARGET_BLEND_69.7as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.1as_dG5.68"
+      ],
+      "depth_ppm": 1108.1,
+      "rp_rearth": 2.94,
+      "insol_earth": 80.302,
+      "stack_snr": 16.04,
+      "loso_snr": 15.02,
+      "odd_even_sigma": 0.73,
+      "half_phi_snr": -2.91,
+      "flat_frac": 0.48,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.16,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 349646323,
+      "period_days": 17.829424542,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_10.2sig_phi0.33",
+        "CONFIRMED_OFF_TARGET_BLEND_101.4as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.12as_dG5.46"
+      ],
+      "depth_ppm": 274.0,
+      "rp_rearth": 2.1,
+      "insol_earth": 82.69,
+      "stack_snr": 9.84,
+      "loso_snr": 9.44,
+      "odd_even_sigma": 0.15,
+      "half_phi_snr": -0.32,
+      "flat_frac": 0.535,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 55557703,
+      "period_days": 7.671091028,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_1.4",
+        "SINGLE_EVENT_DOMINATED_1.2",
+        "FAILS_PERMUTATION_NULL_p0.281",
+        "ODD_EVEN_EB_4.7sig",
+        "CONFIRMED_OFF_TARGET_BLEND_103.3as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.24as_dG4.48"
+      ],
+      "depth_ppm": 72.4,
+      "rp_rearth": 0.79,
+      "insol_earth": 85.682,
+      "stack_snr": 1.37,
+      "loso_snr": 0.89,
+      "odd_even_sigma": 4.65,
+      "half_phi_snr": 1.17,
+      "flat_frac": 0.428,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.09,
+      "p_perm": 0.281
+    },
+    {
+      "tic_id": 350622784,
+      "period_days": 3.839704535,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "MARGINAL_HALF_PHASE_3.3sig"
+      ],
+      "depth_ppm": 2536.5,
+      "rp_rearth": 4.16,
+      "insol_earth": 86.29,
+      "stack_snr": 26.83,
+      "loso_snr": 25.82,
+      "odd_even_sigma": 1.45,
+      "half_phi_snr": 3.28,
+      "flat_frac": 0.273,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.13,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 361973079,
+      "period_days": 12.939543883,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_8.72as_dG6.25"
+      ],
+      "depth_ppm": 889.6,
+      "rp_rearth": 3.3,
+      "insol_earth": 86.333,
+      "stack_snr": 12.6,
+      "loso_snr": 8.77,
+      "odd_even_sigma": 0.51,
+      "half_phi_snr": 0.37,
+      "flat_frac": 0.761,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.82,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 309658987,
+      "period_days": 18.689324533,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.43as_dG7.63"
+      ],
+      "depth_ppm": 520.5,
+      "rp_rearth": 3.1,
+      "insol_earth": 89.881,
+      "stack_snr": 9.33,
+      "loso_snr": 8.86,
+      "odd_even_sigma": 0.09,
+      "half_phi_snr": 2.02,
+      "flat_frac": 0.565,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 2.0,
+      "ruwe": 1.04,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 220435629,
+      "period_days": 6.884170085,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 707.4,
+      "rp_rearth": 2.31,
+      "insol_earth": 90.701,
+      "stack_snr": 9.68,
+      "loso_snr": 8.86,
+      "odd_even_sigma": 0.26,
+      "half_phi_snr": 1.03,
+      "flat_frac": 0.517,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 149498452,
+      "period_days": 11.140826457,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "HALF_PHASE_SECONDARY_EB_4.0sig"
+      ],
+      "flags": [],
+      "depth_ppm": 515.5,
+      "rp_rearth": 2.34,
+      "insol_earth": 91.786,
+      "stack_snr": 18.8,
+      "loso_snr": 17.7,
+      "odd_even_sigma": 0.56,
+      "half_phi_snr": 4.02,
+      "flat_frac": 0.944,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 14.5,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 29778547,
+      "period_days": 9.227698462,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_28.7as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.33as_dG6.54"
+      ],
+      "depth_ppm": 1399.7,
+      "rp_rearth": 3.56,
+      "insol_earth": 93.607,
+      "stack_snr": 24.43,
+      "loso_snr": 23.69,
+      "odd_even_sigma": 0.27,
+      "half_phi_snr": -2.75,
+      "flat_frac": 0.688,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 29780160,
+      "period_days": 20.5370441826,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_-2.9",
+        "SINGLE_EVENT_DOMINATED_-3.8",
+        "FAILS_PERMUTATION_NULL_p0.984",
+        "ODD_EVEN_EB_21.0sig"
+      ],
+      "flags": [],
+      "depth_ppm": -171.3,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": -2.89,
+      "loso_snr": -3.79,
+      "odd_even_sigma": 21.04,
+      "half_phi_snr": 0.86,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.9,
+      "p_perm": 0.9835
+    },
+    {
+      "tic_id": 300654546,
+      "period_days": 8.440041518,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_1.0",
+        "SINGLE_EVENT_DOMINATED_-0.1",
+        "FAILS_PERMUTATION_NULL_p0.281",
+        "ODD_EVEN_EB_7.0sig",
+        "ECCENTRIC_SECONDARY_EB_9.6sig_phi0.65"
+      ],
+      "flags": [],
+      "depth_ppm": 68.2,
+      "rp_rearth": 0.75,
+      "insol_earth": 95.374,
+      "stack_snr": 1.04,
+      "loso_snr": -0.08,
+      "odd_even_sigma": 6.98,
+      "half_phi_snr": 2.83,
+      "flat_frac": 0.21,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.281
+    },
+    {
+      "tic_id": 304275355,
+      "period_days": 9.002084825,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_3.8",
+        "SINGLE_EVENT_DOMINATED_3.2"
+      ],
+      "flags": [
+        "HIGH_RUWE_1.41",
+        "CLOSE_NEIGHBOR_5.2as_dG7.27"
+      ],
+      "depth_ppm": 248.8,
+      "rp_rearth": 1.53,
+      "insol_earth": 98.47,
+      "stack_snr": 3.82,
+      "loso_snr": 2.55,
+      "odd_even_sigma": 2.03,
+      "half_phi_snr": -0.14,
+      "flat_frac": 0.517,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.41,
+      "p_perm": 0.0413
+    },
+    {
+      "tic_id": 350144472,
+      "period_days": 8.319132943,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.12as_dG2.74"
+      ],
+      "depth_ppm": 499.7,
+      "rp_rearth": 2.11,
+      "insol_earth": 98.703,
+      "stack_snr": 12.01,
+      "loso_snr": 11.32,
+      "odd_even_sigma": 2.51,
+      "half_phi_snr": -0.47,
+      "flat_frac": 0.429,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.2,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 349569924,
+      "period_days": 6.81149364,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "HIGH_RUWE_1.44",
+        "CLOSE_NEIGHBOR_1.72as_dG3.27"
+      ],
+      "depth_ppm": 178.2,
+      "rp_rearth": 1.27,
+      "insol_earth": 100.934,
+      "stack_snr": 7.7,
+      "loso_snr": 6.94,
+      "odd_even_sigma": 0.37,
+      "half_phi_snr": -1.58,
+      "flat_frac": 0.411,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.44,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 279055811,
+      "period_days": 11.773296573,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 458.9,
+      "rp_rearth": 2.33,
+      "insol_earth": 101.833,
+      "stack_snr": 7.49,
+      "loso_snr": 6.64,
+      "odd_even_sigma": 0.46,
+      "half_phi_snr": 0,
+      "flat_frac": 0.292,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.13,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 349090987,
+      "period_days": 9.561474639,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_72.9as"
+      ],
+      "flags": [],
+      "depth_ppm": 1081.6,
+      "rp_rearth": 3.69,
+      "insol_earth": 105.297,
+      "stack_snr": 9.98,
+      "loso_snr": 9.42,
+      "odd_even_sigma": 0.06,
+      "half_phi_snr": 1.42,
+      "flat_frac": 0.749,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 220454555,
+      "period_days": 8.872006537,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 632.5,
+      "rp_rearth": 2.65,
+      "insol_earth": 105.979,
+      "stack_snr": 7.97,
+      "loso_snr": 7.25,
+      "odd_even_sigma": 0.65,
+      "half_phi_snr": -0.1,
+      "flat_frac": 0.763,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 231095828,
+      "period_days": 17.769783525,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_16.5sig_phi0.28"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.4as_dG7.95"
+      ],
+      "depth_ppm": 293.3,
+      "rp_rearth": 2.85,
+      "insol_earth": 108.749,
+      "stack_snr": 8.91,
+      "loso_snr": 7.96,
+      "odd_even_sigma": 0.17,
+      "half_phi_snr": -1.42,
+      "flat_frac": 0.31,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 12.7,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 402111289,
+      "period_days": 17.62900015,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 405.7,
+      "rp_rearth": 2.9,
+      "insol_earth": 114.208,
+      "stack_snr": 11.23,
+      "loso_snr": 7.8,
+      "odd_even_sigma": 1.57,
+      "half_phi_snr": 1.31,
+      "flat_frac": 0.68,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 325018789,
+      "period_days": 5.055060129,
+      "verdict": "SURVIVOR_GOLD",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 4795.9,
+      "rp_rearth": 6.29,
+      "insol_earth": 118.225,
+      "stack_snr": 20.11,
+      "loso_snr": 15.38,
+      "odd_even_sigma": 0.69,
+      "half_phi_snr": -0.61,
+      "flat_frac": 0.402,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 2.9,
+      "ruwe": 0.98,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 238078013,
+      "period_days": 5.78214249,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.2sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.65as_dG6.12"
+      ],
+      "depth_ppm": 683.6,
+      "rp_rearth": 2.26,
+      "insol_earth": 122.747,
+      "stack_snr": 17.45,
+      "loso_snr": 15.85,
+      "odd_even_sigma": 3.2,
+      "half_phi_snr": 0.55,
+      "flat_frac": 0.546,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 238028372,
+      "period_days": 9.521076459,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 360.3,
+      "rp_rearth": 1.92,
+      "insol_earth": 122.916,
+      "stack_snr": 10.84,
+      "loso_snr": 10.06,
+      "odd_even_sigma": 0.3,
+      "half_phi_snr": -0.94,
+      "flat_frac": 0.82,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 14.3,
+      "ruwe": 0.86,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 350929695,
+      "period_days": 11.60318581,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_15.4sig_phi0.75"
+      ],
+      "flags": [],
+      "depth_ppm": 712.8,
+      "rp_rearth": 3.21,
+      "insol_earth": 127.377,
+      "stack_snr": 10.11,
+      "loso_snr": 9.22,
+      "odd_even_sigma": 0.04,
+      "half_phi_snr": -0.39,
+      "flat_frac": 0.701,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 33833393,
+      "period_days": 0.58141294,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.69as_dG4.26"
+      ],
+      "depth_ppm": 1316.1,
+      "rp_rearth": 1.2,
+      "insol_earth": 129.063,
+      "stack_snr": 7.05,
+      "loso_snr": 6.4,
+      "odd_even_sigma": 1.15,
+      "half_phi_snr": -0.27,
+      "flat_frac": 0.257,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.17,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 142016767,
+      "period_days": 6.98681353,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_8.85as_dG6.29"
+      ],
+      "depth_ppm": 160.5,
+      "rp_rearth": 1.28,
+      "insol_earth": 130.258,
+      "stack_snr": 6.25,
+      "loso_snr": 5.78,
+      "odd_even_sigma": 0.14,
+      "half_phi_snr": -1.65,
+      "flat_frac": 0.94,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141824304,
+      "period_days": 10.080998244,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_51.3as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.11as_dG6.59"
+      ],
+      "depth_ppm": 466.2,
+      "rp_rearth": 2.41,
+      "insol_earth": 130.536,
+      "stack_snr": 12.43,
+      "loso_snr": 11.74,
+      "odd_even_sigma": 1.4,
+      "half_phi_snr": 0.99,
+      "flat_frac": 0.725,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 299833355,
+      "period_days": 2.234859435,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.75as_dG3.39"
+      ],
+      "depth_ppm": 538.9,
+      "rp_rearth": 1.64,
+      "insol_earth": 130.619,
+      "stack_snr": 8.46,
+      "loso_snr": 7.94,
+      "odd_even_sigma": 1.72,
+      "half_phi_snr": 1.87,
+      "flat_frac": 0.001,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.4,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 364537554,
+      "period_days": 10.386176744,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.52as_dG7.99"
+      ],
+      "depth_ppm": 501.3,
+      "rp_rearth": 2.62,
+      "insol_earth": 136.019,
+      "stack_snr": 8.95,
+      "loso_snr": 8.16,
+      "odd_even_sigma": 0.9,
+      "half_phi_snr": -0.64,
+      "flat_frac": 0.356,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 238894198,
+      "period_days": 3.40282583,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.58as_dG6.8"
+      ],
+      "depth_ppm": 800.5,
+      "rp_rearth": 2.16,
+      "insol_earth": 138.006,
+      "stack_snr": 7.39,
+      "loso_snr": 6.56,
+      "odd_even_sigma": 0.96,
+      "half_phi_snr": -2.62,
+      "flat_frac": 0.451,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 260609301,
+      "period_days": 1.396917363,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.93as_dG6.77"
+      ],
+      "depth_ppm": 142.6,
+      "rp_rearth": 0.78,
+      "insol_earth": 141.0,
+      "stack_snr": 7.32,
+      "loso_snr": 6.76,
+      "odd_even_sigma": 1.02,
+      "half_phi_snr": -2.0,
+      "flat_frac": 0.628,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.32,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 389747863,
+      "period_days": 26.415804888,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_50.7as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.76as_dG7.15"
+      ],
+      "depth_ppm": 586.5,
+      "rp_rearth": 2.86,
+      "insol_earth": 141.944,
+      "stack_snr": 9.85,
+      "loso_snr": 8.67,
+      "odd_even_sigma": 0.7,
+      "half_phi_snr": -1.06,
+      "flat_frac": 0.439,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 426792772,
+      "period_days": 13.0529,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.92as_dG-0.67"
+      ],
+      "depth_ppm": 2797.6,
+      "rp_rearth": 6.97,
+      "insol_earth": 143.105,
+      "stack_snr": 15.81,
+      "loso_snr": 12.52,
+      "odd_even_sigma": 1.2,
+      "half_phi_snr": 1.37,
+      "flat_frac": 0.688,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 14.3,
+      "ruwe": 0.99,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 287495462,
+      "period_days": 25.87130681,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.14as_dG4.49"
+      ],
+      "depth_ppm": 567.6,
+      "rp_rearth": 5.05,
+      "insol_earth": 144.48,
+      "stack_snr": 10.66,
+      "loso_snr": 9.81,
+      "odd_even_sigma": 1.67,
+      "half_phi_snr": -0.86,
+      "flat_frac": 0.745,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 13.1,
+      "ruwe": 1.15,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 300604537,
+      "period_days": 8.68235966,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 456.2,
+      "rp_rearth": 2.42,
+      "insol_earth": 149.402,
+      "stack_snr": 10.45,
+      "loso_snr": 10.0,
+      "odd_even_sigma": 1.22,
+      "half_phi_snr": -1.15,
+      "flat_frac": 0.621,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 374911226,
+      "period_days": 6.463874667,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "INCONSISTENT_SECTORS_27of42"
+      ],
+      "flags": [],
+      "depth_ppm": 169.3,
+      "rp_rearth": 1.31,
+      "insol_earth": 150.0,
+      "stack_snr": 6.43,
+      "loso_snr": 5.64,
+      "odd_even_sigma": 0.45,
+      "half_phi_snr": -5.09,
+      "flat_frac": 0.763,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 382044885,
+      "period_days": 3.47953856,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.89as_dG7.2"
+      ],
+      "depth_ppm": 524.9,
+      "rp_rearth": 1.96,
+      "insol_earth": 152.708,
+      "stack_snr": 9.42,
+      "loso_snr": 8.7,
+      "odd_even_sigma": 0.3,
+      "half_phi_snr": 2.83,
+      "flat_frac": 0.527,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 383618351,
+      "period_days": 19.505771928,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_97.4as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.31as_dG3.73"
+      ],
+      "depth_ppm": 1750.1,
+      "rp_rearth": 7.0,
+      "insol_earth": 155.094,
+      "stack_snr": 9.94,
+      "loso_snr": 8.26,
+      "odd_even_sigma": 0.92,
+      "half_phi_snr": 0.08,
+      "flat_frac": 0.519,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 362125656,
+      "period_days": 18.425934,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.01as_dG0.24"
+      ],
+      "depth_ppm": 1455.5,
+      "rp_rearth": 8.01,
+      "insol_earth": 160.761,
+      "stack_snr": 8.69,
+      "loso_snr": 7.5,
+      "odd_even_sigma": 1.36,
+      "half_phi_snr": 0.56,
+      "flat_frac": 0.771,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 10.8,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 388130817,
+      "period_days": 5.511907715,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.4sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.93as_dG2.15"
+      ],
+      "depth_ppm": 420.7,
+      "rp_rearth": 1.99,
+      "insol_earth": 161.421,
+      "stack_snr": 13.8,
+      "loso_snr": 12.95,
+      "odd_even_sigma": 3.38,
+      "half_phi_snr": -1.18,
+      "flat_frac": 0.598,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 382246532,
+      "period_days": 4.757641661,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.78as_dG7.08"
+      ],
+      "depth_ppm": 281.7,
+      "rp_rearth": 1.44,
+      "insol_earth": 162.478,
+      "stack_snr": 8.19,
+      "loso_snr": 7.29,
+      "odd_even_sigma": 0.73,
+      "half_phi_snr": -0.89,
+      "flat_frac": 0.645,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141822624,
+      "period_days": 7.478897937,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.71as_dG5.1"
+      ],
+      "depth_ppm": 459.0,
+      "rp_rearth": 2.37,
+      "insol_earth": 182.175,
+      "stack_snr": 11.09,
+      "loso_snr": 10.44,
+      "odd_even_sigma": 1.3,
+      "half_phi_snr": 2.3,
+      "flat_frac": 0.656,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.9,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 313725862,
+      "period_days": 7.66830762,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_91.4as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.46as_dG6.02"
+      ],
+      "depth_ppm": 1991.8,
+      "rp_rearth": 5.33,
+      "insol_earth": 187.587,
+      "stack_snr": 7.32,
+      "loso_snr": 5.13,
+      "odd_even_sigma": 0.3,
+      "half_phi_snr": -0.99,
+      "flat_frac": 0.844,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 176932433,
+      "period_days": 2.802117708,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_7.2sig_phi0.57"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.09as_dG2.63"
+      ],
+      "depth_ppm": 856.7,
+      "rp_rearth": 2.36,
+      "insol_earth": 187.923,
+      "stack_snr": 11.3,
+      "loso_snr": 10.27,
+      "odd_even_sigma": 0.11,
+      "half_phi_snr": -1.35,
+      "flat_frac": 0.502,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 29778547,
+      "period_days": 5.32642929,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.33as_dG6.54"
+      ],
+      "depth_ppm": 770.7,
+      "rp_rearth": 2.64,
+      "insol_earth": 194.768,
+      "stack_snr": 16.13,
+      "loso_snr": 15.1,
+      "odd_even_sigma": 2.57,
+      "half_phi_snr": 0.42,
+      "flat_frac": 0.226,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 294748864,
+      "period_days": 12.62919133,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_5.1sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.02as_dG5.44"
+      ],
+      "depth_ppm": 2604.1,
+      "rp_rearth": 8.83,
+      "insol_earth": 199.904,
+      "stack_snr": 27.05,
+      "loso_snr": 20.65,
+      "odd_even_sigma": 5.14,
+      "half_phi_snr": 1.25,
+      "flat_frac": 0.24,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 167753457,
+      "period_days": 8.215987198,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.6as_dG4.29"
+      ],
+      "depth_ppm": 598.6,
+      "rp_rearth": 3.22,
+      "insol_earth": 207.723,
+      "stack_snr": 8.59,
+      "loso_snr": 7.87,
+      "odd_even_sigma": 1.94,
+      "half_phi_snr": -1.83,
+      "flat_frac": 0.54,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.99,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 426197996,
+      "period_days": 2.344804236,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_3.4",
+        "SINGLE_EVENT_DOMINATED_2.9"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.6as_dG5.69"
+      ],
+      "depth_ppm": 1051.4,
+      "rp_rearth": 2.72,
+      "insol_earth": 212.522,
+      "stack_snr": 3.41,
+      "loso_snr": 2.19,
+      "odd_even_sigma": 2.63,
+      "half_phi_snr": 1.14,
+      "flat_frac": 0.748,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.86,
+      "p_perm": 0.0496
+    },
+    {
+      "tic_id": 451573696,
+      "period_days": 0.95772042,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.1as_dG2.13"
+      ],
+      "depth_ppm": 523.1,
+      "rp_rearth": 1.32,
+      "insol_earth": 216.515,
+      "stack_snr": 5.98,
+      "loso_snr": 4.65,
+      "odd_even_sigma": 1.48,
+      "half_phi_snr": -1.4,
+      "flat_frac": 0.638,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.07,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 446887145,
+      "period_days": 3.291068978,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_11.5sig_phi0.72"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.14as_dG6.35"
+      ],
+      "depth_ppm": 2033.3,
+      "rp_rearth": 4.03,
+      "insol_earth": 220.032,
+      "stack_snr": 6.45,
+      "loso_snr": 4.9,
+      "odd_even_sigma": 0.48,
+      "half_phi_snr": 0.98,
+      "flat_frac": 0.908,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.96,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 55664245,
+      "period_days": 3.299286987,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 917.0,
+      "rp_rearth": 2.76,
+      "insol_earth": 225.64,
+      "stack_snr": 15.87,
+      "loso_snr": 14.7,
+      "odd_even_sigma": 0.54,
+      "half_phi_snr": 0.15,
+      "flat_frac": 0.714,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0331
+    },
+    {
+      "tic_id": 270557202,
+      "period_days": 3.906657139,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_2.3",
+        "SINGLE_EVENT_DOMINATED_2.0",
+        "FAILS_PERMUTATION_NULL_p0.157",
+        "ODD_EVEN_EB_5.4sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.19as_dG2.13"
+      ],
+      "depth_ppm": 143.3,
+      "rp_rearth": 1.05,
+      "insol_earth": 228.113,
+      "stack_snr": 2.26,
+      "loso_snr": 1.53,
+      "odd_even_sigma": 5.39,
+      "half_phi_snr": 0.3,
+      "flat_frac": 0.475,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.04,
+      "p_perm": 0.157
+    },
+    {
+      "tic_id": 25195901,
+      "period_days": 11.418516599,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_4.5sig"
+      ],
+      "flags": [],
+      "depth_ppm": 525.6,
+      "rp_rearth": 3.53,
+      "insol_earth": 231.121,
+      "stack_snr": 16.49,
+      "loso_snr": 10.96,
+      "odd_even_sigma": 4.52,
+      "half_phi_snr": -0.26,
+      "flat_frac": 0.279,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.1,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 38826262,
+      "period_days": 0.813410784,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 371.2,
+      "rp_rearth": 1.13,
+      "insol_earth": 234.081,
+      "stack_snr": 6.89,
+      "loso_snr": 6.22,
+      "odd_even_sigma": 0.83,
+      "half_phi_snr": 0.11,
+      "flat_frac": 0.35,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 335562885,
+      "period_days": 5.72595251,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.03as_dG6.27"
+      ],
+      "depth_ppm": 1055.2,
+      "rp_rearth": 4.1,
+      "insol_earth": 235.371,
+      "stack_snr": 6.46,
+      "loso_snr": 4.65,
+      "odd_even_sigma": 0.81,
+      "half_phi_snr": -1.14,
+      "flat_frac": 0.497,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.6,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 261089985,
+      "period_days": 7.724136197,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.85as_dG4.84"
+      ],
+      "depth_ppm": 368.1,
+      "rp_rearth": 2.63,
+      "insol_earth": 240.915,
+      "stack_snr": 6.86,
+      "loso_snr": 6.15,
+      "odd_even_sigma": 0.65,
+      "half_phi_snr": -0.81,
+      "flat_frac": 0.625,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 293935877,
+      "period_days": 12.015259186,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_97.0as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_5.27as_dG7.88"
+      ],
+      "depth_ppm": 258.0,
+      "rp_rearth": 2.52,
+      "insol_earth": 249.607,
+      "stack_snr": 8.96,
+      "loso_snr": 8.38,
+      "odd_even_sigma": 0.47,
+      "half_phi_snr": 0.86,
+      "flat_frac": 0.548,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 425791008,
+      "period_days": 12.57792726,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_45.4as"
+      ],
+      "flags": [],
+      "depth_ppm": 3871.2,
+      "rp_rearth": 10.41,
+      "insol_earth": 252.867,
+      "stack_snr": 8.97,
+      "loso_snr": 5.43,
+      "odd_even_sigma": 0.39,
+      "half_phi_snr": 1.99,
+      "flat_frac": 0.449,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.99,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 30400822,
+      "period_days": 3.74448264,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_5.4sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.76as_dG7.53"
+      ],
+      "depth_ppm": 264.8,
+      "rp_rearth": 1.5,
+      "insol_earth": 253.082,
+      "stack_snr": 9.99,
+      "loso_snr": 7.29,
+      "odd_even_sigma": 5.44,
+      "half_phi_snr": -4.37,
+      "flat_frac": 0.416,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 167126027,
+      "period_days": 5.005507161,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.58as_dG7.0"
+      ],
+      "depth_ppm": 519.7,
+      "rp_rearth": 2.26,
+      "insol_earth": 264.085,
+      "stack_snr": 8.29,
+      "loso_snr": 7.75,
+      "odd_even_sigma": 2.42,
+      "half_phi_snr": -3.14,
+      "flat_frac": 0.648,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.0,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 281928518,
+      "period_days": 1.216052021,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "APERTURE_GROWTH_BLEND_1.88x"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.09as_dG6.33"
+      ],
+      "depth_ppm": 193.2,
+      "rp_rearth": 0.98,
+      "insol_earth": 266.782,
+      "stack_snr": 8.16,
+      "loso_snr": 6.52,
+      "odd_even_sigma": 1.69,
+      "half_phi_snr": -2.79,
+      "flat_frac": 0.855,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.22,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 276737768,
+      "period_days": 19.360689706,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.0as_dG3.06"
+      ],
+      "depth_ppm": 2463.1,
+      "rp_rearth": 10.39,
+      "insol_earth": 283.612,
+      "stack_snr": 17.21,
+      "loso_snr": 14.42,
+      "odd_even_sigma": 1.36,
+      "half_phi_snr": 1.52,
+      "flat_frac": 0.432,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 5.6,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 446890766,
+      "period_days": 0.645077228,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "FAILS_LEAVE_ONE_SECTOR_OUT_2.9"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.47as_dG7.04"
+      ],
+      "depth_ppm": 1087.5,
+      "rp_rearth": 1.85,
+      "insol_earth": 293.868,
+      "stack_snr": 5.52,
+      "loso_snr": 2.94,
+      "odd_even_sigma": 0.73,
+      "half_phi_snr": -0.5,
+      "flat_frac": 0.174,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.13,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 140577277,
+      "period_days": 8.318223833,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.46as_dG5.53"
+      ],
+      "depth_ppm": 217.7,
+      "rp_rearth": 2.19,
+      "insol_earth": 301.412,
+      "stack_snr": 9.83,
+      "loso_snr": 9.26,
+      "odd_even_sigma": 0.26,
+      "half_phi_snr": -1.5,
+      "flat_frac": 0.751,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 14.2,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 389011781,
+      "period_days": 10.38710216,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.45as_dG5.6"
+      ],
+      "depth_ppm": 996.6,
+      "rp_rearth": 5.78,
+      "insol_earth": 317.708,
+      "stack_snr": 13.9,
+      "loso_snr": 12.13,
+      "odd_even_sigma": 1.0,
+      "half_phi_snr": -1.56,
+      "flat_frac": 0.362,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 306510751,
+      "period_days": 0.824771899,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.32as_dG3.02"
+      ],
+      "depth_ppm": 689.2,
+      "rp_rearth": 1.63,
+      "insol_earth": 322.176,
+      "stack_snr": 7.77,
+      "loso_snr": 7.09,
+      "odd_even_sigma": 1.23,
+      "half_phi_snr": -0.42,
+      "flat_frac": 0.529,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 10.7,
+      "ruwe": 1.14,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 31943185,
+      "period_days": 1.200765959,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.6as_dG5.76"
+      ],
+      "depth_ppm": 260.7,
+      "rp_rearth": 1.24,
+      "insol_earth": 347.48,
+      "stack_snr": 7.72,
+      "loso_snr": 7.21,
+      "odd_even_sigma": 1.76,
+      "half_phi_snr": 1.62,
+      "flat_frac": 0.771,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 352139876,
+      "period_days": 4.00714273,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_8.57as_dG4.98"
+      ],
+      "depth_ppm": 941.1,
+      "rp_rearth": 3.18,
+      "insol_earth": 357.148,
+      "stack_snr": 7.22,
+      "loso_snr": 5.69,
+      "odd_even_sigma": 1.39,
+      "half_phi_snr": -0.76,
+      "flat_frac": 0.719,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 369963576,
+      "period_days": 3.692036749,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_13.95as_dG6.93"
+      ],
+      "depth_ppm": 1442.2,
+      "rp_rearth": 4.0,
+      "insol_earth": 360.561,
+      "stack_snr": 12.16,
+      "loso_snr": 9.17,
+      "odd_even_sigma": 0.47,
+      "half_phi_snr": 1.97,
+      "flat_frac": 0.096,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 299901612,
+      "period_days": 2.92041468,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.2sig"
+      ],
+      "flags": [],
+      "depth_ppm": 191.2,
+      "rp_rearth": 1.29,
+      "insol_earth": 381.274,
+      "stack_snr": 11.54,
+      "loso_snr": 10.65,
+      "odd_even_sigma": 3.23,
+      "half_phi_snr": -8.3,
+      "flat_frac": 0.949,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 349092871,
+      "period_days": 5.518650318,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.52as_dG5.47"
+      ],
+      "depth_ppm": 207.7,
+      "rp_rearth": 1.91,
+      "insol_earth": 382.631,
+      "stack_snr": 5.68,
+      "loso_snr": 4.74,
+      "odd_even_sigma": 0.19,
+      "half_phi_snr": -2.77,
+      "flat_frac": 0.702,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.0,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 150103436,
+      "period_days": 2.568266414,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_6.2sig_phi0.42"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.6as_dG6.62"
+      ],
+      "depth_ppm": 167.1,
+      "rp_rearth": 1.16,
+      "insol_earth": 388.68,
+      "stack_snr": 8.76,
+      "loso_snr": 8.22,
+      "odd_even_sigma": 0.63,
+      "half_phi_snr": 0.66,
+      "flat_frac": 0.316,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.87,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 370247285,
+      "period_days": 2.6018089,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.4sig"
+      ],
+      "flags": [],
+      "depth_ppm": 108.4,
+      "rp_rearth": 0.96,
+      "insol_earth": 403.029,
+      "stack_snr": 10.48,
+      "loso_snr": 9.36,
+      "odd_even_sigma": 3.36,
+      "half_phi_snr": 1.03,
+      "flat_frac": 0.61,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 177019905,
+      "period_days": 4.944038186,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_8.96as_dG6.22"
+      ],
+      "depth_ppm": 236.2,
+      "rp_rearth": 1.93,
+      "insol_earth": 405.645,
+      "stack_snr": 10.26,
+      "loso_snr": 9.71,
+      "odd_even_sigma": 0.82,
+      "half_phi_snr": -0.65,
+      "flat_frac": 0.257,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 9.8,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 278182105,
+      "period_days": 4.192776928,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.66as_dG5.67"
+      ],
+      "depth_ppm": 2408.8,
+      "rp_rearth": 5.67,
+      "insol_earth": 440.131,
+      "stack_snr": 22.76,
+      "loso_snr": 20.47,
+      "odd_even_sigma": 0.4,
+      "half_phi_snr": -1.68,
+      "flat_frac": 0.849,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 8.4,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 84173115,
+      "period_days": 2.769552255,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.85as_dG5.0"
+      ],
+      "depth_ppm": 3198.3,
+      "rp_rearth": 6.2,
+      "insol_earth": 441.567,
+      "stack_snr": 6.89,
+      "loso_snr": 4.78,
+      "odd_even_sigma": 1.69,
+      "half_phi_snr": 0.69,
+      "flat_frac": 0.253,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 32051894,
+      "period_days": 0.360517663,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1176.4,
+      "rp_rearth": 1.58,
+      "insol_earth": 444.211,
+      "stack_snr": 8.35,
+      "loso_snr": 7.91,
+      "odd_even_sigma": 1.05,
+      "half_phi_snr": -0.57,
+      "flat_frac": 0.71,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 8.8,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 349635153,
+      "period_days": 10.320972078,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.57as_dG2.17"
+      ],
+      "depth_ppm": 2034.5,
+      "rp_rearth": 8.88,
+      "insol_earth": 457.974,
+      "stack_snr": 5.85,
+      "loso_snr": 4.04,
+      "odd_even_sigma": 2.33,
+      "half_phi_snr": 0.63,
+      "flat_frac": 0.551,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 6.1,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 383618351,
+      "period_days": 8.19334024,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.31as_dG3.73"
+      ],
+      "depth_ppm": 656.9,
+      "rp_rearth": 4.29,
+      "insol_earth": 493.021,
+      "stack_snr": 7.1,
+      "loso_snr": 5.61,
+      "odd_even_sigma": 0.73,
+      "half_phi_snr": -0.65,
+      "flat_frac": 0.655,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.03,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 121449686,
+      "period_days": 9.61461948,
+      "verdict": "SURVIVOR_GOLD",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 4691.0,
+      "rp_rearth": 10.98,
+      "insol_earth": 496.26,
+      "stack_snr": 23.41,
+      "loso_snr": 17.67,
+      "odd_even_sigma": 1.27,
+      "half_phi_snr": 1.81,
+      "flat_frac": 0.613,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 8.8,
+      "ruwe": 0.85,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 287427875,
+      "period_days": 0.28158151654191066,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 654.5,
+      "rp_rearth": 1.09,
+      "insol_earth": 566.584,
+      "stack_snr": 6.43,
+      "loso_snr": 5.35,
+      "odd_even_sigma": 1.45,
+      "half_phi_snr": -0.99,
+      "flat_frac": 0.61,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 238078013,
+      "period_days": 1.74649311,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.65as_dG6.12"
+      ],
+      "depth_ppm": 277.7,
+      "rp_rearth": 1.44,
+      "insol_earth": 605.677,
+      "stack_snr": 8.52,
+      "loso_snr": 7.77,
+      "odd_even_sigma": 0.49,
+      "half_phi_snr": -0.61,
+      "flat_frac": 0.348,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.96,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 402751494,
+      "period_days": 10.359531718,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.59as_dG7.38"
+      ],
+      "depth_ppm": 1207.7,
+      "rp_rearth": 8.57,
+      "insol_earth": 650.805,
+      "stack_snr": 12.34,
+      "loso_snr": 9.56,
+      "odd_even_sigma": 0.91,
+      "half_phi_snr": -2.89,
+      "flat_frac": 0.904,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 341219497,
+      "period_days": 0.311153288,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.88as_dG-5.18"
+      ],
+      "depth_ppm": 569.3,
+      "rp_rearth": 1.17,
+      "insol_earth": 677.991,
+      "stack_snr": 6.81,
+      "loso_snr": 5.57,
+      "odd_even_sigma": 1.01,
+      "half_phi_snr": -2.12,
+      "flat_frac": 0.897,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 0.0331
+    },
+    {
+      "tic_id": 216780294,
+      "period_days": 3.78907731,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.82as_dG5.8"
+      ],
+      "depth_ppm": 5147.9,
+      "rp_rearth": 10.05,
+      "insol_earth": 685.02,
+      "stack_snr": 11.65,
+      "loso_snr": 9.02,
+      "odd_even_sigma": 1.96,
+      "half_phi_snr": 0.62,
+      "flat_frac": 0.948,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 2.4,
+      "ruwe": 1.0,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 141823630,
+      "period_days": 5.773000406,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_79.8as"
+      ],
+      "flags": [],
+      "depth_ppm": 535.6,
+      "rp_rearth": 4.89,
+      "insol_earth": 707.668,
+      "stack_snr": 11.17,
+      "loso_snr": 10.56,
+      "odd_even_sigma": 1.65,
+      "half_phi_snr": -0.76,
+      "flat_frac": 0.53,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.04,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 217156453,
+      "period_days": 3.52893997,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_0.98as_dG4.76"
+      ],
+      "depth_ppm": 2631.5,
+      "rp_rearth": 8.4,
+      "insol_earth": 723.337,
+      "stack_snr": 11.11,
+      "loso_snr": 7.79,
+      "odd_even_sigma": 2.37,
+      "half_phi_snr": -1.08,
+      "flat_frac": 0.457,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.88,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 237049878,
+      "period_days": 2.85375982,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.36as_dG3.55"
+      ],
+      "depth_ppm": 7225.4,
+      "rp_rearth": 11.53,
+      "insol_earth": 806.995,
+      "stack_snr": 14.68,
+      "loso_snr": 10.25,
+      "odd_even_sigma": 2.16,
+      "half_phi_snr": 1.54,
+      "flat_frac": 0.414,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 395926633,
+      "period_days": 3.723449614,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.6sig",
+        "CONFIRMED_OFF_TARGET_BLEND_81.9as"
+      ],
+      "flags": [
+        "GRAZING_SHAPE_flat0.16",
+        "CLOSE_NEIGHBOR_4.76as_dG3.44"
+      ],
+      "depth_ppm": 2666.5,
+      "rp_rearth": 7.58,
+      "insol_earth": 884.822,
+      "stack_snr": 10.01,
+      "loso_snr": 8.46,
+      "odd_even_sigma": 3.58,
+      "half_phi_snr": 1.42,
+      "flat_frac": 0.163,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.9,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 343485889,
+      "period_days": 5.64200164,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "HIGH_RUWE_1.98"
+      ],
+      "depth_ppm": 5384.6,
+      "rp_rearth": 14.21,
+      "insol_earth": 960.605,
+      "stack_snr": 47.97,
+      "loso_snr": 39.33,
+      "odd_even_sigma": 1.69,
+      "half_phi_snr": 1.42,
+      "flat_frac": 0.805,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.5,
+      "ruwe": 1.98,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 55523569,
+      "period_days": 1.87011245,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 123.4,
+      "rp_rearth": 1.26,
+      "insol_earth": 1031.559,
+      "stack_snr": 6.15,
+      "loso_snr": 5.77,
+      "odd_even_sigma": 0.42,
+      "half_phi_snr": -5.76,
+      "flat_frac": 0.214,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0165
+    },
+    {
+      "tic_id": 238873381,
+      "period_days": 0.99025565,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 405.6,
+      "rp_rearth": 1.75,
+      "insol_earth": 1037.893,
+      "stack_snr": 8.46,
+      "loso_snr": 7.54,
+      "odd_even_sigma": 1.58,
+      "half_phi_snr": 0.64,
+      "flat_frac": 0.174,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.05,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 207979327,
+      "period_days": 3.767354675,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_34.7as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.21as_dG4.57"
+      ],
+      "depth_ppm": 5516.2,
+      "rp_rearth": 11.44,
+      "insol_earth": 1093.98,
+      "stack_snr": 8.3,
+      "loso_snr": 6.21,
+      "odd_even_sigma": 1.82,
+      "half_phi_snr": -6.51,
+      "flat_frac": 0.483,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.87,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 278825764,
+      "period_days": 5.6117025,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 89.5,
+      "rp_rearth": 1.99,
+      "insol_earth": 1109.054,
+      "stack_snr": 10.39,
+      "loso_snr": 9.81,
+      "odd_even_sigma": 0.46,
+      "half_phi_snr": -2.75,
+      "flat_frac": 0.627,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 119983414,
+      "period_days": 0.506752612,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 535.5,
+      "rp_rearth": 1.76,
+      "insol_earth": 1148.348,
+      "stack_snr": 6.58,
+      "loso_snr": 3.64,
+      "odd_even_sigma": 0.81,
+      "half_phi_snr": 0.4,
+      "flat_frac": 0.336,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.1,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 161115553,
+      "period_days": 3.664192169,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_7.4sig_phi0.15"
+      ],
+      "flags": [
+        "GRAZING_SHAPE_flat0.18",
+        "CLOSE_NEIGHBOR_7.44as_dG4.64"
+      ],
+      "depth_ppm": 3659.7,
+      "rp_rearth": 8.9,
+      "insol_earth": 1223.563,
+      "stack_snr": 16.05,
+      "loso_snr": 14.01,
+      "odd_even_sigma": 2.14,
+      "half_phi_snr": -0.83,
+      "flat_frac": 0.177,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 10.3,
+      "ruwe": 0.81,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 452667940,
+      "period_days": 6.468865292,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_97.9as"
+      ],
+      "flags": [
+        "GRAZING_SHAPE_flat0.13",
+        "CLOSE_NEIGHBOR_11.1as_dG3.45"
+      ],
+      "depth_ppm": 1553.3,
+      "rp_rearth": 9.33,
+      "insol_earth": 1237.217,
+      "stack_snr": 8.84,
+      "loso_snr": 7.6,
+      "odd_even_sigma": 0.63,
+      "half_phi_snr": -1.78,
+      "flat_frac": 0.133,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 343723608,
+      "period_days": 4.94609625,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.85as_dG3.24"
+      ],
+      "depth_ppm": 4296.0,
+      "rp_rearth": 15.68,
+      "insol_earth": 1461.028,
+      "stack_snr": 26.17,
+      "loso_snr": 17.27,
+      "odd_even_sigma": 1.12,
+      "half_phi_snr": -0.02,
+      "flat_frac": 0.764,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 8.0,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 89742089,
+      "period_days": 2.6502491,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.09as_dG4.84"
+      ],
+      "depth_ppm": 8497.4,
+      "rp_rearth": 13.19,
+      "insol_earth": 1551.685,
+      "stack_snr": 16.72,
+      "loso_snr": 11.94,
+      "odd_even_sigma": 1.62,
+      "half_phi_snr": 2.88,
+      "flat_frac": 0.717,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.99,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 261725872,
+      "period_days": 0.214670434,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "FAILS_PERMUTATION_NULL_p1.000",
+        "ODD_EVEN_EB_3.3sig",
+        "HALF_PHASE_SECONDARY_EB_4.3sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_11.04as_dG6.92"
+      ],
+      "depth_ppm": 237.6,
+      "rp_rearth": 0.91,
+      "insol_earth": 1559.118,
+      "stack_snr": 6.27,
+      "loso_snr": 4.41,
+      "odd_even_sigma": 3.28,
+      "half_phi_snr": 4.32,
+      "flat_frac": 0.494,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 49297186,
+      "period_days": 5.778563,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_48.8as"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.7as_dG2.48"
+      ],
+      "depth_ppm": 982.6,
+      "rp_rearth": 8.29,
+      "insol_earth": 1722.676,
+      "stack_snr": 10.31,
+      "loso_snr": 7.73,
+      "odd_even_sigma": 1.37,
+      "half_phi_snr": 0.78,
+      "flat_frac": 0.486,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 141213114,
+      "period_days": 0.305826654,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_-9.8",
+        "SINGLE_EVENT_DOMINATED_-13.8",
+        "FAILS_PERMUTATION_NULL_p1.000",
+        "ODD_EVEN_EB_25.8sig",
+        "HALF_PHASE_SECONDARY_EB_16.2sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.63as_dG6.01"
+      ],
+      "depth_ppm": -143.7,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": -9.78,
+      "loso_snr": -13.97,
+      "odd_even_sigma": 25.79,
+      "half_phi_snr": 16.24,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.99,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 326268214,
+      "period_days": 3.060992591,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_7.0sig_phi0.15",
+        "CONFIRMED_OFF_TARGET_BLEND_86.8as"
+      ],
+      "flags": [
+        "HIGH_GAIA_RVERR_10.2kms",
+        "CLOSE_NEIGHBOR_6.29as_dG5.36"
+      ],
+      "depth_ppm": 5760.8,
+      "rp_rearth": 11.99,
+      "insol_earth": 1828.165,
+      "stack_snr": 9.11,
+      "loso_snr": 6.16,
+      "odd_even_sigma": 0.66,
+      "half_phi_snr": -1.81,
+      "flat_frac": 0.529,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.92,
+      "p_perm": 0.0248
+    },
+    {
+      "tic_id": 149301516,
+      "period_days": 1.119174958,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "MARGINAL_HALF_PHASE_3.3sig"
+      ],
+      "depth_ppm": 215.0,
+      "rp_rearth": 1.59,
+      "insol_earth": 2256.477,
+      "stack_snr": 8.75,
+      "loso_snr": 8.11,
+      "odd_even_sigma": 0.63,
+      "half_phi_snr": 3.31,
+      "flat_frac": 0.553,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 14.0,
+      "ruwe": 1.08,
+      "p_perm": 0.0331
+    },
+    {
+      "tic_id": 217145605,
+      "period_days": 4.1527885,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_7.5sig_phi0.68"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.28as_dG3.98"
+      ],
+      "depth_ppm": 3125.1,
+      "rp_rearth": 15.63,
+      "insol_earth": 2309.414,
+      "stack_snr": 11.8,
+      "loso_snr": 9.46,
+      "odd_even_sigma": 1.94,
+      "half_phi_snr": -1.26,
+      "flat_frac": 0.821,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 4.3,
+      "ruwe": 0.78,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 38939548,
+      "period_days": 0.325577884,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_10.6sig",
+        "HALF_PHASE_SECONDARY_EB_45.9sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.86as_dG1.96"
+      ],
+      "depth_ppm": 400.7,
+      "rp_rearth": 1.54,
+      "insol_earth": 2373.343,
+      "stack_snr": 13.11,
+      "loso_snr": 7.75,
+      "odd_even_sigma": 10.55,
+      "half_phi_snr": 45.92,
+      "flat_frac": 0.867,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 0.0105
+    },
+    {
+      "tic_id": 219154810,
+      "period_days": 1.779699793,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1832.1,
+      "rp_rearth": 7.03,
+      "insol_earth": 2731.993,
+      "stack_snr": 17.98,
+      "loso_snr": 16.89,
+      "odd_even_sigma": 1.8,
+      "half_phi_snr": -0.32,
+      "flat_frac": 0.297,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.22,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 368873165,
+      "period_days": 2.190139173,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.1sig"
+      ],
+      "flags": [
+        "GRAZING_SHAPE_flat0.18",
+        "CLOSE_NEIGHBOR_5.02as_dG2.71"
+      ],
+      "depth_ppm": 2526.1,
+      "rp_rearth": 7.99,
+      "insol_earth": 3058.887,
+      "stack_snr": 9.86,
+      "loso_snr": 7.18,
+      "odd_even_sigma": 3.08,
+      "half_phi_snr": 0.14,
+      "flat_frac": 0.176,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 11.1,
+      "ruwe": 1.36,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 323728876,
+      "period_days": 0.296917357,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "FAILS_PERMUTATION_NULL_p1.000",
+        "ECCENTRIC_SECONDARY_EB_6.6sig_phi0.57"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.49as_dG2.44"
+      ],
+      "depth_ppm": 96.4,
+      "rp_rearth": 0.79,
+      "insol_earth": 5301.463,
+      "stack_snr": 10.89,
+      "loso_snr": 4.37,
+      "odd_even_sigma": 0.25,
+      "half_phi_snr": -13.13,
+      "flat_frac": 0.396,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.95,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 375058181,
+      "period_days": 0.96993004,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.52as_dG7.94"
+      ],
+      "depth_ppm": 136.2,
+      "rp_rearth": 1.99,
+      "insol_earth": 6347.125,
+      "stack_snr": 13.75,
+      "loso_snr": 12.98,
+      "odd_even_sigma": 0.92,
+      "half_phi_snr": -1.37,
+      "flat_frac": 0.894,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.77,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 33880183,
+      "period_days": 0.487406202722768,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.52as_dG7.14"
+      ],
+      "depth_ppm": 406.6,
+      "rp_rearth": 2.55,
+      "insol_earth": 10331.506,
+      "stack_snr": 10.69,
+      "loso_snr": 10.12,
+      "odd_even_sigma": 0.26,
+      "half_phi_snr": -1.03,
+      "flat_frac": 0.761,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 317129023,
+      "period_days": 0.51773495,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_14.31as_dG6.88"
+      ],
+      "depth_ppm": 671.5,
+      "rp_rearth": 4.08,
+      "insol_earth": 11007.452,
+      "stack_snr": 9.87,
+      "loso_snr": 8.43,
+      "odd_even_sigma": 0.53,
+      "half_phi_snr": -0.74,
+      "flat_frac": 0.201,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.15,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 403032242,
+      "period_days": 0.715481748,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_2.57as_dG6.67"
+      ],
+      "depth_ppm": 369.8,
+      "rp_rearth": 3.65,
+      "insol_earth": 14985.901,
+      "stack_snr": 8.06,
+      "loso_snr": 6.52,
+      "odd_even_sigma": 2.93,
+      "half_phi_snr": -0.52,
+      "flat_frac": 0.135,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.83,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 453080727,
+      "period_days": 0.570401604,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_4.32as_dG6.97"
+      ],
+      "depth_ppm": 162.5,
+      "rp_rearth": 2.3,
+      "insol_earth": 17129.971,
+      "stack_snr": 11.85,
+      "loso_snr": 11.34,
+      "odd_even_sigma": 0.29,
+      "half_phi_snr": 0.16,
+      "flat_frac": 0.373,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.15,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 25131743,
+      "period_days": 9.7705138,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_54.6as"
+      ],
+      "flags": [
+        "HIGH_RUWE_19.60",
+        "CLOSE_NEIGHBOR_10.73as_dG7.57"
+      ],
+      "depth_ppm": 571.7,
+      "rp_rearth": 2.23,
+      "insol_earth": 56.925,
+      "stack_snr": 13.15,
+      "loso_snr": 12.53,
+      "odd_even_sigma": 0.07,
+      "half_phi_snr": -1.54,
+      "flat_frac": 0.316,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 19.6,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 89743336,
+      "period_days": 1.51265611,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.21as_dG4.58"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.94,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 172051777,
+      "period_days": 3.13464868,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_8.0sig_phi0.72"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_0.75as_dG0.44"
+      ],
+      "depth_ppm": 5607.0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 22.02,
+      "loso_snr": 18.54,
+      "odd_even_sigma": 0.64,
+      "half_phi_snr": 1.04,
+      "flat_frac": 0.677,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.36,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 218757121,
+      "period_days": 1.763827595,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "CONFIRMED_OFF_TARGET_BLEND_95.3as"
+      ],
+      "flags": [
+        "HIGH_RUWE_2.86",
+        "HIGH_GAIA_RVERR_7.6kms",
+        "CLOSE_NEIGHBOR_0.71as_dG0.01"
+      ],
+      "depth_ppm": 6274.8,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 40.6,
+      "loso_snr": 36.7,
+      "odd_even_sigma": 0.71,
+      "half_phi_snr": 1.22,
+      "flat_frac": 0.563,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 2.86,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 220429677,
+      "period_days": 3.72068561,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.3sig"
+      ],
+      "flags": [],
+      "depth_ppm": 1699.1,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 21.05,
+      "loso_snr": 19.37,
+      "odd_even_sigma": 3.33,
+      "half_phi_snr": -0.75,
+      "flat_frac": 0.586,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": null,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 231743967,
+      "period_days": 3.68680011,
+      "verdict": "SUSPECT",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_3.44as_dG6.05"
+      ],
+      "depth_ppm": 944.6,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 5.05,
+      "loso_snr": 4.47,
+      "odd_even_sigma": 0.32,
+      "half_phi_snr": 2.86,
+      "flat_frac": 0.664,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": null,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 256097842,
+      "period_days": 3.33878101,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ODD_EVEN_EB_3.5sig"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.52as_dG2.46"
+      ],
+      "depth_ppm": 961.5,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 20.97,
+      "loso_snr": 8.73,
+      "odd_even_sigma": 3.51,
+      "half_phi_snr": 1.87,
+      "flat_frac": 0.112,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.85,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 259408683,
+      "period_days": 2.914346465,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.49as_dG-0.84"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 271693977,
+      "period_days": 8.1834688222,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_7.44as_dG7.47"
+      ],
+      "depth_ppm": 689.4,
+      "rp_rearth": 7.15,
+      "insol_earth": 366.586,
+      "stack_snr": 19.81,
+      "loso_snr": 18.76,
+      "odd_even_sigma": 2.12,
+      "half_phi_snr": 0.61,
+      "flat_frac": 0.469,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 5.0,
+      "ruwe": 0.97,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 279573822,
+      "period_days": 2.97864887,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.19as_dG4.63"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.99,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 287953381,
+      "period_days": 2.808037199,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.08as_dG-0.21"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.04,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 304696553,
+      "period_days": 6.46845,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "ECCENTRIC_SECONDARY_EB_6.7sig_phi0.68",
+        "CONFIRMED_OFF_TARGET_BLEND_26.7as"
+      ],
+      "flags": [
+        "HIGH_RUWE_21.82",
+        "CLOSE_NEIGHBOR_9.46as_dG2.34"
+      ],
+      "depth_ppm": 580.0,
+      "rp_rearth": 1.7,
+      "insol_earth": null,
+      "stack_snr": 8.9,
+      "loso_snr": 6.66,
+      "odd_even_sigma": 0.82,
+      "half_phi_snr": 2.56,
+      "flat_frac": 0.709,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 21.82,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 350716333,
+      "period_days": 4.066810308,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.08,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 358402541,
+      "period_days": 14.30362631,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.58as_dG-3.21"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.89,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 362381944,
+      "period_days": 7.618050099,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_6.67as_dG4.39"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.06,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 366055101,
+      "period_days": 12.84532374,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [],
+      "depth_ppm": 1394.9,
+      "rp_rearth": 9.55,
+      "insol_earth": 132.53,
+      "stack_snr": 9.19,
+      "loso_snr": 6.47,
+      "odd_even_sigma": 1.04,
+      "half_phi_snr": -3.93,
+      "flat_frac": 0.833,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 2.9,
+      "ruwe": 0.95,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 382480103,
+      "period_days": 11.174979,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_1.42as_dG6.0"
+      ],
+      "depth_ppm": 2443.8,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 13.98,
+      "loso_snr": 9.18,
+      "odd_even_sigma": 1.78,
+      "half_phi_snr": -0.79,
+      "flat_frac": 0.786,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 5.5,
+      "ruwe": 0.79,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 393198038,
+      "period_days": 4.0090718145,
+      "verdict": "SURVIVOR_SILVER",
+      "kills": [],
+      "flags": [
+        "CLOSE_NEIGHBOR_9.22as_dG5.9"
+      ],
+      "depth_ppm": 2322.8,
+      "rp_rearth": 12.78,
+      "insol_earth": 941.863,
+      "stack_snr": 19.4,
+      "loso_snr": 16.29,
+      "odd_even_sigma": 0.9,
+      "half_phi_snr": -1.73,
+      "flat_frac": 0.575,
+      "n_on_target_px": 1,
+      "best_px_offset_as": 6.7,
+      "ruwe": 1.01,
+      "p_perm": 0.0083
+    },
+    {
+      "tic_id": 402221593,
+      "period_days": 1.226137883,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_12.42as_dG4.53"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 425943747,
+      "period_days": 4.27354321,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "HIGH_GAIA_RVERR_7.1kms",
+        "CLOSE_NEIGHBOR_9.07as_dG1.43"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 0.98,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 456574561,
+      "period_days": 0.744588967,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "WEAK_OR_NO_QLP_SNR_0.0",
+        "FAILS_PERMUTATION_NULL_p1.000"
+      ],
+      "flags": [
+        "CLOSE_NEIGHBOR_10.62as_dG3.21"
+      ],
+      "depth_ppm": 0,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 0,
+      "loso_snr": 0,
+      "odd_even_sigma": null,
+      "half_phi_snr": 0,
+      "flat_frac": null,
+      "n_on_target_px": 0,
+      "best_px_offset_as": null,
+      "ruwe": 1.02,
+      "p_perm": 1.0
+    },
+    {
+      "tic_id": 394564171,
+      "period_days": 4.9815714,
+      "verdict": "ELIMINATED",
+      "kills": [
+        "HALF_PHASE_SECONDARY_EB_4.4sig"
+      ],
+      "flags": [
+        "HIGH_RUWE_1.49"
+      ],
+      "depth_ppm": 15755.7,
+      "rp_rearth": null,
+      "insol_earth": null,
+      "stack_snr": 123.0,
+      "loso_snr": 111.92,
+      "odd_even_sigma": 1.45,
+      "half_phi_snr": 4.44,
+      "flat_frac": 0.511,
+      "n_on_target_px": 2,
+      "best_px_offset_as": 7.9,
+      "ruwe": 1.49,
+      "p_perm": 0.0083
+    }
+  ]
+}

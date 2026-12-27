@@ -1,0 +1,12 @@
+{
+ "positions": 385,
+ "objects_within_60_arcsec": {
+  "VSX": 226,
+  "Gaia DR3 eclipsing binaries": 28,
+  "TESS eclipsing binaries (Prsa+ 2022)": 0,
+  "DTARPS (Melton+ 2024)": 0,
+  "DIAMANTE (Montalto+ 2020)": 0,
+  "Olmschenk+ 2021": 0
+ },
+ "same_period": []
+}

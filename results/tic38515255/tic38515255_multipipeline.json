@@ -1,0 +1,595 @@
+{
+  "TARS": {
+    "combined": {
+      "FLUX": {
+        "n_sec": 9,
+        "ppm": 453.0,
+        "err": 72.4,
+        "snr": 6.26
+      }
+    },
+    "per_sector": [
+      {
+        "sec": 1,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 13,
+          "ppm": 754.5,
+          "err": 340.8,
+          "snr": 2.21
+        }
+      },
+      {
+        "sec": 12,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 13,
+          "ppm": 1286.9,
+          "err": 337.0,
+          "snr": 3.82
+        }
+      },
+      {
+        "sec": 27,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": -1263.6,
+          "err": 313.2,
+          "snr": -4.03
+        }
+      },
+      {
+        "sec": 32,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 522.3,
+          "err": 190.0,
+          "snr": 2.75
+        }
+      },
+      {
+        "sec": 38,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 714.4,
+          "err": 214.2,
+          "snr": 3.33
+        }
+      },
+      {
+        "sec": 64,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 113,
+          "ppm": 1236.6,
+          "err": 185.3,
+          "snr": 6.67
+        }
+      },
+      {
+        "sec": 69,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 117,
+          "ppm": 705.8,
+          "err": 181.9,
+          "snr": 3.88
+        }
+      },
+      {
+        "sec": 90,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 117,
+          "ppm": -405.9,
+          "err": 196.9,
+          "snr": -2.06
+        }
+      },
+      {
+        "sec": 96,
+        "cols_found": [
+          "FLUX"
+        ],
+        "FLUX": {
+          "covered": true,
+          "n_in": 118,
+          "ppm": 162.1,
+          "err": 186.6,
+          "snr": 0.87
+        }
+      }
+    ]
+  },
+  "TESS-SPOC": {
+    "combined": {
+      "PDCSAP_FLUX": {
+        "n_sec": 6,
+        "ppm": 445.9,
+        "err": 35.9,
+        "snr": 12.42
+      },
+      "SAP_FLUX": {
+        "n_sec": 6,
+        "ppm": 591.2,
+        "err": 40.7,
+        "snr": 14.52
+      }
+    },
+    "per_sector": [
+      {
+        "sec": 1,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 13,
+          "ppm": 264.1,
+          "err": 64.9,
+          "snr": 4.07
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 13,
+          "ppm": 544.8,
+          "err": 100.5,
+          "snr": 5.42
+        }
+      },
+      {
+        "sec": 12,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": false,
+          "n_in": 0,
+          "n_oot": 0
+        },
+        "SAP_FLUX": {
+          "covered": false,
+          "n_in": 0,
+          "n_oot": 0
+        }
+      },
+      {
+        "sec": 27,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 310.1,
+          "err": 109.5,
+          "snr": 2.83
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 231.5,
+          "err": 107.5,
+          "snr": 2.15
+        }
+      },
+      {
+        "sec": 32,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 472.7,
+          "err": 84.5,
+          "snr": 5.59
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 430.7,
+          "err": 90.3,
+          "snr": 4.77
+        }
+      },
+      {
+        "sec": 38,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 532.8,
+          "err": 108.4,
+          "snr": 4.92
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 39,
+          "ppm": 487.4,
+          "err": 111.3,
+          "snr": 4.38
+        }
+      },
+      {
+        "sec": 64,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 113,
+          "ppm": 880.6,
+          "err": 101.3,
+          "snr": 8.69
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 113,
+          "ppm": 1528.7,
+          "err": 106.6,
+          "snr": 14.34
+        }
+      },
+      {
+        "sec": 69,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 117,
+          "ppm": 453.4,
+          "err": 87.0,
+          "snr": 5.21
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 117,
+          "ppm": 443.1,
+          "err": 88.9,
+          "snr": 4.98
+        }
+      }
+    ]
+  },
+  "TGLC": {
+    "combined": {
+      "CAL_PSF_FLUX": {
+        "n_sec": 1,
+        "ppm": 1733.6,
+        "err": 563.3,
+        "snr": 3.08
+      },
+      "PSF_FLUX": {
+        "n_sec": 1,
+        "ppm": 1347.4,
+        "err": 496.6,
+        "snr": 2.71
+      }
+    },
+    "per_sector": [
+      {
+        "sec": 1,
+        "cols_found": [
+          "PSF_FLUX",
+          "APERTURE_FLUX",
+          "CAL_PSF_FLUX",
+          "CAL_APER_FLUX"
+        ],
+        "CAL_PSF_FLUX": {
+          "covered": true,
+          "n_in": 13,
+          "ppm": 1733.6,
+          "err": 563.3,
+          "snr": 3.08
+        },
+        "PSF_FLUX": {
+          "covered": true,
+          "n_in": 13,
+          "ppm": 1347.4,
+          "err": 496.6,
+          "snr": 2.71
+        },
+        "CAL_APER_FLUX": {
+          "covered": true,
+          "n_in": 13,
+          "ppm": 811.3,
+          "err": 170.7,
+          "snr": 4.75
+        }
+      }
+    ]
+  },
+  "GSFC-ELEANOR-LITE": {
+    "combined": {
+      "CORR_FLUX": {
+        "n_sec": 2,
+        "ppm": 257.8,
+        "err": 129.9,
+        "snr": 1.98
+      },
+      "PCA_FLUX": {
+        "n_sec": 2,
+        "ppm": 315.1,
+        "err": 125.9,
+        "snr": 2.5
+      }
+    },
+    "per_sector": [
+      {
+        "sec": 1,
+        "cols_found": [
+          "RAW_FLUX",
+          "CORR_FLUX",
+          "FLUX_ERR",
+          "FLUX_BKG",
+          "PCA_FLUX"
+        ],
+        "CORR_FLUX": {
+          "covered": true,
+          "n_in": 11,
+          "ppm": 430.9,
+          "err": 141.8,
+          "snr": 3.04
+        },
+        "PCA_FLUX": {
+          "covered": true,
+          "n_in": 11,
+          "ppm": 482.0,
+          "err": 137.2,
+          "snr": 3.51
+        }
+      },
+      {
+        "sec": 12,
+        "cols_found": [
+          "RAW_FLUX",
+          "CORR_FLUX",
+          "FLUX_ERR",
+          "FLUX_BKG",
+          "PCA_FLUX"
+        ],
+        "CORR_FLUX": {
+          "covered": true,
+          "n_in": 10,
+          "ppm": -645.6,
+          "err": 323.9,
+          "snr": -1.99
+        },
+        "PCA_FLUX": {
+          "covered": true,
+          "n_in": 10,
+          "ppm": -574.6,
+          "err": 316.8,
+          "snr": -1.81
+        }
+      }
+    ]
+  },
+  "SPOC": {
+    "combined": {
+      "PDCSAP_FLUX": {
+        "n_sec": 6,
+        "ppm": 417.0,
+        "err": 38.5,
+        "snr": 10.83
+      },
+      "SAP_FLUX": {
+        "n_sec": 6,
+        "ppm": 353.5,
+        "err": 39.1,
+        "snr": 9.04
+      }
+    },
+    "per_sector": [
+      {
+        "sec": 1,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 194,
+          "ppm": 324.7,
+          "err": 96.7,
+          "snr": 3.36
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 194,
+          "ppm": 567.2,
+          "err": 98.2,
+          "snr": 5.77
+        }
+      },
+      {
+        "sec": 12,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": false,
+          "n_in": 0,
+          "n_oot": 0
+        },
+        "SAP_FLUX": {
+          "covered": false,
+          "n_in": 0,
+          "n_oot": 0
+        }
+      },
+      {
+        "sec": 27,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 196,
+          "ppm": 315.5,
+          "err": 96.4,
+          "snr": 3.27
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 196,
+          "ppm": 270.8,
+          "err": 100.4,
+          "snr": 2.7
+        }
+      },
+      {
+        "sec": 32,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 195,
+          "ppm": 404.3,
+          "err": 97.8,
+          "snr": 4.13
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 195,
+          "ppm": 364.6,
+          "err": 95.2,
+          "snr": 3.83
+        }
+      },
+      {
+        "sec": 38,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 196,
+          "ppm": 557.4,
+          "err": 94.3,
+          "snr": 5.91
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 196,
+          "ppm": 452.4,
+          "err": 96.8,
+          "snr": 4.67
+        }
+      },
+      {
+        "sec": 90,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 195,
+          "ppm": 505.3,
+          "err": 94.5,
+          "snr": 5.35
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 195,
+          "ppm": 131.3,
+          "err": 98.8,
+          "snr": 1.33
+        }
+      },
+      {
+        "sec": 96,
+        "cols_found": [
+          "SAP_FLUX",
+          "SAP_FLUX_ERR",
+          "PDCSAP_FLUX",
+          "PDCSAP_FLUX_ERR"
+        ],
+        "PDCSAP_FLUX": {
+          "covered": true,
+          "n_in": 196,
+          "ppm": 389.9,
+          "err": 87.3,
+          "snr": 4.47
+        },
+        "SAP_FLUX": {
+          "covered": true,
+          "n_in": 196,
+          "ppm": 330.9,
+          "err": 87.3,
+          "snr": 3.79
+        }
+      }
+    ]
+  }
+}
