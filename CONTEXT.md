@@ -9,7 +9,7 @@ Each dip could be a planet, but also a pair of stars, a neighbouring star or noi
 
 | Label | Signals | Meaning |
 |---|---:|---|
-| `new_candidate` | 13 | Passed the tests, is on no list that was checked, and a second measurement agrees. Each one still has an open doubt, see section 2. |
+| `new_candidate` | 13 | Passed the tests, is on no list that was checked, and a second measurement agrees: 11 at the same period, 2 at a simple fraction of it. Each one still has an open doubt, see section 2. |
 | `new_weaker` | 24 | Passed the tests, is on no list that was checked, but the second measurement is weaker. |
 | `disputed` | 1 | TIC 38515255, the Earth-sized favourite. See section 3. |
 | `partly_checked` | 28 | Passed the light tests. Its position on the pixel images was never measured. |
@@ -194,7 +194,8 @@ The 13 signals with S/N 7 or more that only this test rejected, on none of the l
 | 383618351 | 19.5058 | 7.0 | 7.0 (8.5) | same period | 97 | 0.9 | unresolved pairs of stars and foreign light are still possible; only seven dips |
 
 TIC 29778547 has a third signal at 5.3264 days (S/N 9.3), whose position was never measured. If all three are planets,
-they are 2.6, 3.6 and 3.5 times as wide as Earth.
+they are 2.6, 3.6 and 3.5 times as wide as Earth. But the star is variable, and that alone can fool such a search, so
+rule that out first.
 
 ## 5. Which lists were compared
 
@@ -215,8 +216,8 @@ they are 2.6, 3.6 and 3.5 times as wide as Earth.
 A match means the same star, or a neighbour within 150 arcsec, at the same period or a simple multiple of it. "New"
 means only: on none of these lists on 26 December 2026. A web search on the same day looked for the star
 numbers of all signals in the tables, texts and papers of 381 Zenodo records about TESS planet candidates from October to
-December 2026, and for those of the new candidates in GitHub code, except TIC
-402751494, 426792772 and 446877790, where GitHub did not answer. Its finds, from Aggarwal, Benoit, Gilmore, Molina,
+December 2026, and for those of the new candidates in GitHub code. GitHub did not
+answer for TIC 402751494, 426792772, 446877790 and 29778547. The finds, from Aggarwal, Benoit, Gilmore, Molina,
 Nguyen, Patil and Rahle, are in [data/other_listings.csv](data/other_listings.csv) and count as listed here. Sixteen large
 files on Zenodo were left out.
 
@@ -313,7 +314,8 @@ Next steps, most useful first:
 1. For the 4 best: a false-positive estimate (for example with TRICERATOPS), then a telescope that can separate
    close stars. Ask an astronomer before claiming anything.
 2. Repeat the position test with the better method of rounds 2 and 3 for the signals that only the automatic test
-   rejected. Start with the 13 strong ones in section 4, TIC 29778547 first.
+   rejected. Start with the 13 strong ones in section 4. For TIC 29778547, first test whether the star's own
+   variability causes the dips.
 3. Run the vetting on the 30 unvetted signals that reach S/N 7.
 4. Repeat the failed pixel test for the 28 partly checked ones.
 5. Watch TIC 38515255 in March 2027.
